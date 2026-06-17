@@ -2,7 +2,7 @@
   "camp": {
     "name": "Tábor 2026",
     "subtitle": "Program, survival a zodpovednosti pre vedúcich",
-    "location": "Doplniť miesto",
+    "location": "Zuberec",
     "dateRange": "19. 7. - 30. 7. 2026"
   },
   "matrices": [
@@ -36,18 +36,18 @@
               "title": "Tour de tábor + pravidlá",
               "type": "program",
               "place": "",
-              "owner": "Ťahač",
+              "owner": "Strýko",
               "helpers": [
                 "Bianka",
-                "Eliška"
+                "3li"
               ],
               "notes": "",
               "sourceCell": "B40",
               "assignmentTitle": "Tour de tábor - pravidlá",
-              "ownerId": "tahac",
+              "ownerId": "stryko",
               "helperIds": [
                 "bianka",
-                "eliska"
+                "3li"
               ]
             },
             {
@@ -125,7 +125,7 @@
               "owner": "Pali",
               "helpers": [
                 "Edo",
-                "Eliška"
+                "3li"
               ],
               "notes": "",
               "sourceCell": "B54",
@@ -133,7 +133,7 @@
               "ownerId": "pali",
               "helperIds": [
                 "edo",
-                "eliska"
+                "3li"
               ]
             },
             {
@@ -183,7 +183,7 @@
           "id": "main-c",
           "label": "pondelok",
           "date": "2026-07-20",
-          "kitchen": "Eliška",
+          "kitchen": "3li",
           "theme": "",
           "items": [
             {
@@ -348,16 +348,16 @@
               "title": "Byliny & Dreviny",
               "type": "program",
               "place": "",
-              "owner": "Paja",
+              "owner": "Raja",
               "helpers": [
-                "Ťahač"
+                "Strýko"
               ],
               "notes": "",
               "sourceCell": "C43",
               "assignmentTitle": "Byliny a dreviny",
-              "ownerId": "paja",
+              "ownerId": "raja",
               "helperIds": [
-                "tahac"
+                "stryko"
               ]
             },
             {
@@ -471,13 +471,13 @@
             }
           ],
           "dayNumber": 2,
-          "kitchenId": "eliska"
+          "kitchenId": "3li"
         },
         {
           "id": "main-d",
           "label": "utorok",
           "date": "2026-07-21",
-          "kitchen": "Paja",
+          "kitchen": "Raja",
           "theme": "",
           "items": [
             {
@@ -577,7 +577,7 @@
               "title": "Ohne, drevo a varenie",
               "type": "program",
               "place": "",
-              "owner": "Paja",
+              "owner": "Raja",
               "helpers": [
                 "Edo",
                 "Kiko"
@@ -585,7 +585,7 @@
               "notes": "",
               "sourceCell": "D20",
               "assignmentTitle": "Ohne drevo a varenie",
-              "ownerId": "paja",
+              "ownerId": "raja",
               "helperIds": [
                 "edo",
                 "kiko"
@@ -760,7 +760,7 @@
             }
           ],
           "dayNumber": 3,
-          "kitchenId": "paja"
+          "kitchenId": "raja"
         },
         {
           "id": "main-e",
@@ -1142,17 +1142,17 @@
               "title": "Kartografia",
               "type": "program",
               "place": "",
-              "owner": "Ťahač",
+              "owner": "Strýko",
               "helpers": [
-                "Eliška",
+                "3li",
                 "Luna"
               ],
               "notes": "",
               "sourceCell": "F20",
               "assignmentTitle": "Kartografia",
-              "ownerId": "tahac",
+              "ownerId": "stryko",
               "helperIds": [
-                "eliska",
+                "3li",
                 "luna"
               ]
             },
@@ -1205,13 +1205,13 @@
               "helpers": [
                 "Pali",
                 "Gabo",
-                "Paja",
+                "Raja",
                 "Timka",
-                "Ťahač",
+                "Strýko",
                 "Agi",
                 "Edo",
                 "Bianka",
-                "Eliška",
+                "3li",
                 "Kiko",
                 "Luna",
                 "Tami"
@@ -1223,13 +1223,13 @@
               "helperIds": [
                 "pali",
                 "gabo",
-                "paja",
+                "raja",
                 "timka",
-                "tahac",
+                "stryko",
                 "agi",
                 "edo",
                 "bianka",
-                "eliska",
+                "3li",
                 "kiko",
                 "luna",
                 "tami"
@@ -1463,8 +1463,8 @@
               "place": "",
               "owner": "Gabo",
               "helpers": [
-                "Paja",
-                "Ťahač",
+                "Raja",
+                "Strýko",
                 "Agi",
                 "Edo",
                 "Kiko"
@@ -1474,8 +1474,8 @@
               "assignmentTitle": "LARP",
               "ownerId": "gabo",
               "helperIds": [
-                "paja",
-                "tahac",
+                "raja",
+                "stryko",
                 "agi",
                 "edo",
                 "kiko"
@@ -1528,8 +1528,8 @@
               "place": "",
               "owner": "Gabo",
               "helpers": [
-                "Paja",
-                "Ťahač",
+                "Raja",
+                "Strýko",
                 "Agi",
                 "Edo",
                 "Kiko"
@@ -1539,8 +1539,8 @@
               "assignmentTitle": "LARP",
               "ownerId": "gabo",
               "helperIds": [
-                "paja",
-                "tahac",
+                "raja",
+                "stryko",
                 "agi",
                 "edo",
                 "kiko"
@@ -1763,12 +1763,12 @@
               "title": "Vymenené doobedie",
               "type": "režim",
               "place": "",
-              "owner": "Eliška",
+              "owner": "3li",
               "helpers": [],
               "notes": "",
               "sourceCell": "H20",
               "assignmentTitle": "Vymenené doobedie",
-              "ownerId": "eliska",
+              "ownerId": "3li",
               "helperIds": []
             },
             {
@@ -1816,7 +1816,7 @@
               "title": "Kupkanye + MASTER PIERKO",
               "type": "program",
               "place": "",
-              "owner": "Paja",
+              "owner": "Raja",
               "helpers": [
                 "Agi",
                 "Luna"
@@ -1824,7 +1824,7 @@
               "notes": "",
               "sourceCell": "H35",
               "assignmentTitle": "Master pierko",
-              "ownerId": "paja",
+              "ownerId": "raja",
               "helperIds": [
                 "agi",
                 "luna"
@@ -1891,7 +1891,7 @@
               "place": "",
               "owner": "Pali",
               "helpers": [
-                "Ťahač",
+                "Strýko",
                 "Edo"
               ],
               "notes": "",
@@ -1899,7 +1899,7 @@
               "assignmentTitle": "Táborák s woodcraftom",
               "ownerId": "pali",
               "helperIds": [
-                "tahac",
+                "stryko",
                 "edo"
               ]
             },
@@ -2318,9 +2318,9 @@
               "owner": "Gabo",
               "helpers": [
                 "Timka",
-                "Ťahač",
+                "Strýko",
                 "Edo",
-                "Eliška"
+                "3li"
               ],
               "notes": "",
               "sourceCell": "J20",
@@ -2328,9 +2328,9 @@
               "ownerId": "gabo",
               "helperIds": [
                 "timka",
-                "tahac",
+                "stryko",
                 "edo",
-                "eliska"
+                "3li"
               ]
             },
             {
@@ -2405,9 +2405,9 @@
               "owner": "Gabo",
               "helpers": [
                 "Timka",
-                "Ťahač",
+                "Strýko",
                 "Edo",
-                "Eliška"
+                "3li"
               ],
               "notes": "",
               "sourceCell": "K6",
@@ -2415,9 +2415,9 @@
               "ownerId": "gabo",
               "helperIds": [
                 "timka",
-                "tahac",
+                "stryko",
                 "edo",
-                "eliska"
+                "3li"
               ]
             },
             {
@@ -3113,9 +3113,9 @@
               "owner": "Gabo",
               "helpers": [
                 "Timka",
-                "Ťahač",
+                "Strýko",
                 "Edo",
-                "Eliška"
+                "3li"
               ],
               "notes": "",
               "sourceCell": "B20",
@@ -3123,9 +3123,9 @@
               "ownerId": "gabo",
               "helperIds": [
                 "timka",
-                "tahac",
+                "stryko",
                 "edo",
-                "eliska"
+                "3li"
               ]
             },
             {
@@ -3186,12 +3186,12 @@
               "title": "večera",
               "type": "režim",
               "place": "",
-              "owner": "Paja",
+              "owner": "Raja",
               "helpers": [],
               "notes": "",
               "sourceCell": "B48",
               "assignmentTitle": "Dôvera",
-              "ownerId": "paja",
+              "ownerId": "raja",
               "helperIds": []
             },
             {
@@ -3462,20 +3462,20 @@
   "responsibilities": [
     {
       "title": "Tour de tábor - pravidlá",
-      "owner": "Ťahač",
+      "owner": "Strýko",
       "backup": "Bianka",
       "helpers": [
         "Bianka",
-        "Eliška"
+        "3li"
       ],
       "cadence": "1. deň",
       "status": "Priradené",
-      "details": "Ťahač, Bianka, Eliška",
-      "ownerId": "tahac",
+      "details": "Strýko, Bianka, 3li",
+      "ownerId": "stryko",
       "backupId": "bianka",
       "helperIds": [
         "bianka",
-        "eliska"
+        "3li"
       ]
     },
     {
@@ -3496,16 +3496,16 @@
       "backup": "Edo",
       "helpers": [
         "Edo",
-        "Eliška"
+        "3li"
       ],
       "cadence": "1. deň",
       "status": "Priradené",
-      "details": "Pali, Edo, Eliška",
+      "details": "Pali, Edo, 3li",
       "ownerId": "pali",
       "backupId": "edo",
       "helperIds": [
         "edo",
-        "eliska"
+        "3li"
       ]
     },
     {
@@ -3556,18 +3556,18 @@
     },
     {
       "title": "Byliny a dreviny",
-      "owner": "Paja",
-      "backup": "Ťahač",
+      "owner": "Raja",
+      "backup": "Strýko",
       "helpers": [
-        "Ťahač"
+        "Strýko"
       ],
       "cadence": "2. deň",
       "status": "Priradené",
-      "details": "Paja, Ťahač",
-      "ownerId": "paja",
-      "backupId": "tahac",
+      "details": "Raja, Strýko",
+      "ownerId": "raja",
+      "backupId": "stryko",
       "helperIds": [
-        "tahac"
+        "stryko"
       ]
     },
     {
@@ -3588,7 +3588,7 @@
     },
     {
       "title": "Ohne drevo a varenie",
-      "owner": "Paja",
+      "owner": "Raja",
       "backup": "Edo",
       "helpers": [
         "Edo",
@@ -3596,8 +3596,8 @@
       ],
       "cadence": "3. deň",
       "status": "Priradené",
-      "details": "Paja, Edo, Kiko",
-      "ownerId": "paja",
+      "details": "Raja, Edo, Kiko",
+      "ownerId": "raja",
       "backupId": "edo",
       "helperIds": [
         "edo",
@@ -3702,19 +3702,19 @@
     },
     {
       "title": "Kartografia",
-      "owner": "Ťahač",
-      "backup": "Eliška",
+      "owner": "Strýko",
+      "backup": "3li",
       "helpers": [
-        "Eliška",
+        "3li",
         "Luna"
       ],
       "cadence": "5. deň",
       "status": "Priradené",
-      "details": "Ťahač, Eliška, Luna",
-      "ownerId": "tahac",
-      "backupId": "eliska",
+      "details": "Strýko, 3li, Luna",
+      "ownerId": "stryko",
+      "backupId": "3li",
       "helperIds": [
-        "eliska",
+        "3li",
         "luna"
       ]
     },
@@ -3725,32 +3725,32 @@
       "helpers": [
         "Pali",
         "Gabo",
-        "Paja",
+        "Raja",
         "Timka",
-        "Ťahač",
+        "Strýko",
         "Agi",
         "Edo",
         "Bianka",
-        "Eliška",
+        "3li",
         "Kiko",
         "Luna",
         "Tami"
       ],
       "cadence": "5. deň",
       "status": "Priradené",
-      "details": "Aďka, Pali, Gabo, Paja, Timka, Ťahač, Agi, Edo, Bianka, Eliška, Kiko, Luna, Tami",
+      "details": "Aďka, Pali, Gabo, Raja, Timka, Strýko, Agi, Edo, Bianka, 3li, Kiko, Luna, Tami",
       "ownerId": "adka",
       "backupId": "pali",
       "helperIds": [
         "pali",
         "gabo",
-        "paja",
+        "raja",
         "timka",
-        "tahac",
+        "stryko",
         "agi",
         "edo",
         "bianka",
-        "eliska",
+        "3li",
         "kiko",
         "luna",
         "tami"
@@ -3771,22 +3771,22 @@
     {
       "title": "LARP",
       "owner": "Gabo",
-      "backup": "Paja",
+      "backup": "Raja",
       "helpers": [
-        "Paja",
-        "Ťahač",
+        "Raja",
+        "Strýko",
         "Agi",
         "Edo",
         "Kiko"
       ],
       "cadence": "6. deň",
       "status": "Priradené",
-      "details": "Gabo, Paja, Ťahač, Agi, Edo, Kiko",
+      "details": "Gabo, Raja, Strýko, Agi, Edo, Kiko",
       "ownerId": "gabo",
-      "backupId": "paja",
+      "backupId": "raja",
       "helperIds": [
-        "paja",
-        "tahac",
+        "raja",
+        "stryko",
         "agi",
         "edo",
         "kiko"
@@ -3810,19 +3810,19 @@
     },
     {
       "title": "Vymenené doobedie",
-      "owner": "Eliška",
+      "owner": "3li",
       "backup": "",
       "helpers": [],
       "cadence": "7. deň",
       "status": "Priradené",
-      "details": "Eliška",
-      "ownerId": "eliska",
+      "details": "3li",
+      "ownerId": "3li",
       "backupId": "",
       "helperIds": []
     },
     {
       "title": "Master pierko",
-      "owner": "Paja",
+      "owner": "Raja",
       "backup": "Agi",
       "helpers": [
         "Agi",
@@ -3830,8 +3830,8 @@
       ],
       "cadence": "7. deň",
       "status": "Priradené",
-      "details": "Paja, Agi, Luna",
-      "ownerId": "paja",
+      "details": "Raja, Agi, Luna",
+      "ownerId": "raja",
       "backupId": "agi",
       "helperIds": [
         "agi",
@@ -3841,18 +3841,18 @@
     {
       "title": "Táborák s woodcraftom",
       "owner": "Pali",
-      "backup": "Ťahač",
+      "backup": "Strýko",
       "helpers": [
-        "Ťahač",
+        "Strýko",
         "Edo"
       ],
       "cadence": "7. deň",
       "status": "Priradené",
-      "details": "Pali, Ťahač, Edo",
+      "details": "Pali, Strýko, Edo",
       "ownerId": "pali",
-      "backupId": "tahac",
+      "backupId": "stryko",
       "helperIds": [
-        "tahac",
+        "stryko",
         "edo"
       ]
     },
@@ -3896,20 +3896,20 @@
       "backup": "Timka",
       "helpers": [
         "Timka",
-        "Ťahač",
+        "Strýko",
         "Edo",
-        "Eliška"
+        "3li"
       ],
       "cadence": "9. deň",
       "status": "Priradené",
-      "details": "Gabo, Timka, Ťahač, Edo, Eliška",
+      "details": "Gabo, Timka, Strýko, Edo, 3li",
       "ownerId": "gabo",
       "backupId": "timka",
       "helperIds": [
         "timka",
-        "tahac",
+        "stryko",
         "edo",
-        "eliska"
+        "3li"
       ]
     },
     {
@@ -3918,20 +3918,20 @@
       "backup": "Timka",
       "helpers": [
         "Timka",
-        "Ťahač",
+        "Strýko",
         "Edo",
-        "Eliška"
+        "3li"
       ],
       "cadence": "10. deň",
       "status": "Priradené",
-      "details": "Gabo, Timka, Ťahač, Edo, Eliška",
+      "details": "Gabo, Timka, Strýko, Edo, 3li",
       "ownerId": "gabo",
       "backupId": "timka",
       "helperIds": [
         "timka",
-        "tahac",
+        "stryko",
         "edo",
-        "eliska"
+        "3li"
       ]
     },
     {
@@ -4000,13 +4000,13 @@
     },
     {
       "title": "Využívaj čas",
-      "owner": "Ťahač",
+      "owner": "Strýko",
       "backup": "",
       "helpers": [],
       "cadence": "Zamyslenie deň 4",
       "status": "Priradené",
-      "details": "Ťahač",
-      "ownerId": "tahac",
+      "details": "Strýko",
+      "ownerId": "stryko",
       "backupId": "",
       "helperIds": []
     },
@@ -4048,13 +4048,13 @@
     },
     {
       "title": "Dôvera",
-      "owner": "Paja",
+      "owner": "Raja",
       "backup": "",
       "helpers": [],
       "cadence": "Zamyslenie deň 9",
       "status": "Priradené",
-      "details": "Paja",
-      "ownerId": "paja",
+      "details": "Raja",
+      "ownerId": "raja",
       "backupId": "",
       "helperIds": []
     },
@@ -4147,13 +4147,13 @@
       "people": [
         "Aďka",
         "Tami",
-        "Bia",
+        "Bianka",
         "Agi",
         "Raja",
         "Gabo",
         "Edo",
-        "Eliška",
-        "Filip",
+        "3li",
+        "Strýko",
         "Timka",
         "Pali"
       ],
@@ -4161,13 +4161,13 @@
       "personIds": [
         "adka",
         "tami",
-        "bia",
+        "bianka",
         "agi",
         "raja",
         "gabo",
         "edo",
-        "eliska",
-        "filip",
+        "3li",
+        "stryko",
         "timka",
         "pali"
       ]
@@ -4175,11 +4175,11 @@
     {
       "title": "Plánovačka online",
       "people": [
-        "Kiťo"
+        "Kiko"
       ],
       "details": "",
       "personIds": [
-        "kito"
+        "kiko"
       ]
     },
     {
@@ -4187,12 +4187,12 @@
       "people": [
         "Aďka",
         "Tami",
-        "Bia",
+        "Bianka",
         "Agi",
         "Raja",
         "Edo",
-        "Eliška",
-        "Ťahač",
+        "3li",
+        "Strýko",
         "Timka",
         "Luna",
         "Kiko"
@@ -4201,12 +4201,12 @@
       "personIds": [
         "adka",
         "tami",
-        "bia",
+        "bianka",
         "agi",
         "raja",
         "edo",
-        "eliska",
-        "tahac",
+        "3li",
+        "stryko",
         "timka",
         "luna",
         "kiko"
@@ -4229,10 +4229,7 @@
         "Anet"
       ],
       "details": "Táňa 20-26.7.; Anet 26-30.7. maybe",
-      "personIds": [
-        "tana",
-        "anet"
-      ]
+      "personIds": []
     },
     {
       "title": "Zdravotník",
@@ -4242,8 +4239,7 @@
       ],
       "details": "Marianka 27-29.7.",
       "personIds": [
-        "adka",
-        "marianka"
+        "adka"
       ]
     },
     {
@@ -4264,16 +4260,16 @@
       "title": "Puťák - vĺčatá",
       "people": [
         "3li",
-        "Ťahač",
-        "Bia",
+        "Strýko",
+        "Bianka",
         "Tami",
         "Benji"
       ],
       "details": "1-3.7.; Benji otázne",
       "personIds": [
         "3li",
-        "tahac",
-        "bia",
+        "stryko",
+        "bianka",
         "tami",
         "benji"
       ]
@@ -4298,7 +4294,7 @@
       "title": "Puťák - rangeri",
       "people": [
         "3li",
-        "Ťahač",
+        "Strýko",
         "Bianka",
         "Ella",
         "Tami",
@@ -4311,26 +4307,23 @@
       "details": "3-5.7. + nové",
       "personIds": [
         "3li",
-        "tahac",
+        "stryko",
         "bianka",
-        "ella",
         "tami",
-        "john",
         "timka",
         "agi",
-        "edo",
-        "jamaha"
+        "edo"
       ]
     },
     {
       "title": "Programový vodca",
       "people": [
-        "Eliška",
+        "3li",
         "Aďka"
       ],
       "details": "Aďka super",
       "personIds": [
-        "eliska",
+        "3li",
         "adka"
       ]
     },
@@ -4338,16 +4331,16 @@
       "title": "Táborový vodca",
       "people": [
         "Pali",
-        "Bia",
-        "Filip",
-        "Paja"
+        "Bianka",
+        "Strýko",
+        "Raja"
       ],
-      "details": "Bia + Filip + Paja shadowing",
+      "details": "Bianka + Strýko + Raja shadowing",
       "personIds": [
         "pali",
-        "bia",
-        "filip",
-        "paja"
+        "bianka",
+        "stryko",
+        "raja"
       ]
     },
     {
@@ -4363,12 +4356,12 @@
     {
       "title": "Bodovanie + nástenkár",
       "people": [
-        "Tamarka",
+        "Tami",
         "Edo"
       ],
       "details": "Aj podsady; Edo tech nástenkár",
       "personIds": [
-        "tamarka",
+        "tami",
         "edo"
       ]
     },
@@ -4404,12 +4397,12 @@
     {
       "title": "Ekonóm",
       "people": [
-        "Filip",
+        "Strýko",
         "Pali"
       ],
       "details": "Pali super",
       "personIds": [
-        "filip",
+        "stryko",
         "pali"
       ]
     },
@@ -4429,15 +4422,15 @@
       "title": "Fotograf",
       "people": [
         "Kiko",
-        "Paja",
-        "Tamarka",
+        "Raja",
+        "Tami",
         "Agi"
       ],
       "details": "",
       "personIds": [
         "kiko",
-        "paja",
-        "tamarka",
+        "raja",
+        "tami",
         "agi"
       ]
     },
@@ -4452,12 +4445,12 @@
     {
       "title": "Ceny",
       "people": [
-        "Eliška",
+        "3li",
         "Aďka"
       ],
       "details": "",
       "personIds": [
-        "eliska",
+        "3li",
         "adka"
       ]
     },
@@ -4485,13 +4478,13 @@
       "title": "Labutie pierka",
       "people": [
         "Bianka",
-        "Eliška",
+        "3li",
         "Edo"
       ],
       "details": "",
       "personIds": [
         "bianka",
-        "eliska",
+        "3li",
         "edo"
       ]
     },
@@ -4552,7 +4545,7 @@
       "range": "27-30.7."
     },
     {
-      "name": "Kiťo",
+      "name": "Kiko",
       "range": "19-26.7."
     }
   ],
@@ -4575,12 +4568,6 @@
       "phone": ""
     },
     {
-      "id": "anet",
-      "name": "Anet",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
       "id": "adka",
       "name": "Aďka",
       "role": "Vedúci",
@@ -4589,12 +4576,6 @@
     {
       "id": "benji",
       "name": "Benji",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "bia",
-      "name": "Bia",
       "role": "Vedúci",
       "phone": ""
     },
@@ -4611,38 +4592,8 @@
       "phone": ""
     },
     {
-      "id": "eliska",
-      "name": "Eliška",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "ella",
-      "name": "Ella",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "filip",
-      "name": "Filip",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
       "id": "gabo",
       "name": "Gabo",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "jamaha",
-      "name": "Jamaha",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "john",
-      "name": "John",
       "role": "Vedúci",
       "phone": ""
     },
@@ -4653,26 +4604,8 @@
       "phone": ""
     },
     {
-      "id": "kito",
-      "name": "Kiťo",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
       "id": "luna",
       "name": "Luna",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "marianka",
-      "name": "Marianka",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "paja",
-      "name": "Paja",
       "role": "Vedúci",
       "phone": ""
     },
@@ -4695,12 +4628,6 @@
       "phone": ""
     },
     {
-      "id": "tamarka",
-      "name": "Tamarka",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
       "id": "tami",
       "name": "Tami",
       "role": "Vedúci",
@@ -4709,18 +4636,6 @@
     {
       "id": "timka",
       "name": "Timka",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "tana",
-      "name": "Táňa",
-      "role": "Vedúci",
-      "phone": ""
-    },
-    {
-      "id": "tahac",
-      "name": "Ťahač",
       "role": "Vedúci",
       "phone": ""
     }

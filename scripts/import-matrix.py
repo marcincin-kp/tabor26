@@ -18,6 +18,18 @@ NS = {
 }
 REL_NS = {'rel': 'http://schemas.openxmlformats.org/package/2006/relationships'}
 
+NAME_ALIASES = {
+    'Filip': 'Strýko',
+    'Ťahač': 'Strýko',
+    'Eliška': '3li',
+    'Tamarka': 'Tami',
+    'Paja': 'Raja',
+    'Kiťo': 'Kiko',
+    'Bia': 'Bianka',
+}
+
+HIDDEN_LEADERS = {'Anet', 'Táňa', 'Marianka', 'Ella', 'John', 'Jamaha'}
+
 
 def column_index(ref):
     letters = re.match(r'[A-Z]+', ref).group(0)
@@ -55,6 +67,30 @@ def clean(value):
     if value.endswith('.0') and value[:-2].isdigit():
         return value[:-2]
     return value
+
+
+def canonical_name(value):
+    value = clean(value)
+    return NAME_ALIASES.get(value, value)
+
+
+def canonical_people(values):
+    result = []
+    seen = set()
+    for value in values:
+        name = canonical_name(value)
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        result.append(name)
+    return result
+
+
+def canonical_text(value):
+    text = clean(value)
+    for source, target in sorted(NAME_ALIASES.items(), key=lambda item: len(item[0]), reverse=True):
+        text = re.sub(rf'(?<!\w){re.escape(source)}(?!\w)', target, text)
+    return text
 
 
 class WorkbookReader:
@@ -127,7 +163,7 @@ def parse_matrix(reader, sheet_name, matrix_id, title):
         day_label = clean(cells.get((1, col)))
         date_raw = cells.get((4, col))
         if day_label and date_raw:
-            leader = clean(cells.get((2, col)))
+            leader = canonical_name(cells.get((2, col)))
             day_columns.append({
                 'col': col,
                 'id': f'{matrix_id}-{column_letter(col).lower()}',
@@ -235,9 +271,10 @@ def parse_responsibilities(reader):
         for col, leader in leader_cols.items():
             value = clean(cells.get((row, col)))
             if value:
-                owners.append(value)
+                owners.append(canonical_name(value))
         if not owners:
             continue
+        owners = canonical_people(owners)
         responsibilities.append({
             'title': title,
             'owner': owners[0],
@@ -263,7 +300,7 @@ def camp_tasks():
 
 
 def staff_roles():
-    return [
+    roles = [
         {'title': 'Plánovačka', 'people': ['Aďka', 'Tami', 'Bia', 'Agi', 'Raja', 'Gabo', 'Edo', 'Eliška', 'Filip', 'Timka', 'Pali'], 'details': ''},
         {'title': 'Plánovačka online', 'people': ['Kiťo'], 'details': ''},
         {'title': 'Staff - program', 'people': ['Aďka', 'Tami', 'Bia', 'Agi', 'Raja', 'Edo', 'Eliška', 'Ťahač', 'Timka', 'Luna', 'Kiko'], 'details': ''},
@@ -294,6 +331,9 @@ def staff_roles():
         {'title': 'Pošta', 'people': ['Timka'], 'details': ''},
         {'title': 'Knižnica', 'people': ['Gabo'], 'details': ''},
     ]
+    for role in roles:
+        role['people'] = canonical_people(role['people'])
+    return roles
 
 
 def availability():
@@ -303,6 +343,28 @@ def availability():
         {'name': 'Marianka', 'range': '27-30.7.'},
         {'name': 'Kiťo', 'range': '19-26.7.'},
     ]
+
+
+def apply_name_corrections(data):
+    for matrix in data['matrices']:
+        for day in matrix['days']:
+            day['kitchen'] = canonical_name(day.get('kitchen', ''))
+            for activity in day['items']:
+                activity['owner'] = canonical_name(activity.get('owner', ''))
+                activity['helpers'] = canonical_people(activity.get('helpers', []))
+    for item in data['responsibilities']:
+        item['owner'] = canonical_name(item.get('owner', ''))
+        item['backup'] = canonical_name(item.get('backup', ''))
+        item['helpers'] = canonical_people(item.get('helpers', []))
+        item['details'] = ', '.join(canonical_people([item['owner'], *item.get('helpers', [])]))
+    for item in data.get('tasks', []):
+        item['owner'] = canonical_name(item.get('owner', ''))
+        item['details'] = canonical_text(item.get('details', ''))
+    for role in data.get('staffRoles', []):
+        role['people'] = canonical_people(role.get('people', []))
+        role['details'] = canonical_text(role.get('details', ''))
+    for item in data.get('availability', []):
+        item['name'] = canonical_name(item.get('name', ''))
 
 
 def apply_known_date_corrections(data):
@@ -385,7 +447,7 @@ def apply_responsibilities_to_matrices(data):
 
 def collect_leaders(data):
     names = set()
-    non_people = {'Eliškina FABka', 'Kuchyňa', 'Oktavka', 'Zdravotník'}
+    non_people = {'Eliškina FABka', 'Kuchyňa', 'Oktavka', 'Zdravotník', *HIDDEN_LEADERS}
     for matrix in data['matrices']:
         for day in matrix['days']:
             if day.get('kitchen'):
@@ -408,8 +470,9 @@ def collect_leaders(data):
         names.update(role.get('people', []))
     for item in data.get('availability', []):
         names.add(item['name'])
-    people = [name for name in names if name and name not in non_people]
-    return [{'id': slug(name), 'name': name, 'role': 'Vedúci', 'phone': ''} for name in sorted(people, key=str.casefold)]
+    people = [canonical_name(name) for name in names if name and canonical_name(name) not in non_people and name not in non_people]
+    people = sorted(set(people), key=str.casefold)
+    return [{'id': slug(name), 'name': name, 'role': 'Vedúci', 'phone': ''} for name in people]
 
 
 def slug(value):
@@ -444,7 +507,7 @@ def main():
         'camp': {
             'name': 'Tábor 2026',
             'subtitle': 'Program, survival a zodpovednosti pre vedúcich',
-            'location': 'Doplniť miesto',
+            'location': 'Zuberec',
             'dateRange': '19. 7. - 30. 7. 2026',
         },
         'matrices': [
@@ -463,6 +526,7 @@ def main():
     }
     apply_known_date_corrections(data)
     apply_responsibilities_to_matrices(data)
+    apply_name_corrections(data)
     data['leaders'] = collect_leaders(data)
     normalize_people(data)
     Path(sys.argv[2]).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

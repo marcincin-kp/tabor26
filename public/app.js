@@ -17,7 +17,6 @@ const elements = {
   dayFilter: document.querySelector('#day-filter'),
   leaderFilter: document.querySelector('#leader-filter'),
   searchFilter: document.querySelector('#search-filter'),
-  announcements: document.querySelector('#announcements'),
   scheduleTitle: document.querySelector('#schedule-title'),
   schedule: document.querySelector('#schedule'),
   tasks: document.querySelector('#tasks'),
@@ -142,12 +141,6 @@ function renderDayFilter() {
     ...activeMatrix().days.map((day) => `<option value="${day.id}">${day.label} ${day.date ? `(${formatDate(day.date)})` : ''}</option>`)
   ].join('');
   elements.dayFilter.value = state.selectedDay;
-}
-
-function renderAnnouncements() {
-  elements.announcements.innerHTML = state.data.announcements
-    .map((announcement) => `<article><span>Info</span><p>${announcement}</p></article>`)
-    .join('');
 }
 
 function renderNextActivity() {
@@ -304,7 +297,6 @@ async function init() {
     state.selectedMatrix = state.data.matrices[0]?.id || 'main';
     renderCampInfo();
     renderFilters();
-    renderAnnouncements();
     render();
     bindEvents();
   } catch (error) {
