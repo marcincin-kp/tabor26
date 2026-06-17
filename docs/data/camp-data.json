@@ -1,0 +1,4728 @@
+{
+  "camp": {
+    "name": "Tábor 2026",
+    "subtitle": "Program, survival a zodpovednosti pre vedúcich",
+    "location": "Doplniť miesto",
+    "dateRange": "19. 7. - 30. 7. 2026"
+  },
+  "matrices": [
+    {
+      "id": "main",
+      "title": "Hlavná matica",
+      "days": [
+        {
+          "id": "main-b",
+          "label": "nedeľa",
+          "date": "2026-07-19",
+          "kitchen": "Kuchyňa",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "16:00",
+              "title": "Cesta na tábor",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "16:00",
+              "end": "17:00",
+              "title": "Tour de tábor + pravidlá",
+              "type": "program",
+              "place": "",
+              "owner": "Ťahač",
+              "helpers": [
+                "Bianka",
+                "Eliška"
+              ],
+              "notes": "",
+              "sourceCell": "B40",
+              "assignmentTitle": "Tour de tábor - pravidlá",
+              "ownerId": "tahac",
+              "helperIds": [
+                "bianka",
+                "eliska"
+              ]
+            },
+            {
+              "time": "17:00",
+              "end": "18:00",
+              "title": "Vybaľovanie",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B44",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "17:00",
+              "end": "18:00",
+              "title": "Ice breaker",
+              "type": "program",
+              "place": "",
+              "owner": "Luna",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B46",
+              "assignmentTitle": "Ice breaker",
+              "ownerId": "luna",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NÁŠUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYDINA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Táborák s menami a pierkami",
+              "type": "program",
+              "place": "",
+              "owner": "Pali",
+              "helpers": [
+                "Edo",
+                "Eliška"
+              ],
+              "notes": "",
+              "sourceCell": "B54",
+              "assignmentTitle": "Táborák s menami - Predstavenie pierok",
+              "ownerId": "pali",
+              "helperIds": [
+                "edo",
+                "eliska"
+              ]
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 1,
+          "kitchenId": ""
+        },
+        {
+          "id": "main-c",
+          "label": "pondelok",
+          "date": "2026-07-20",
+          "kitchen": "Eliška",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Úvod buddy času",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "13:00",
+              "title": "Cvičko - vstup",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [
+                "Bianka"
+              ],
+              "notes": "",
+              "sourceCell": "C19",
+              "assignmentTitle": "Cvičko - vstup",
+              "ownerId": "adka",
+              "helperIds": [
+                "bianka"
+              ]
+            },
+            {
+              "time": "12:00",
+              "end": "13:00",
+              "title": "Služby - úvod",
+              "type": "logistika",
+              "place": "",
+              "owner": "Timka",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C25",
+              "assignmentTitle": "Služby - úvod",
+              "ownerId": "timka",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "OBJED",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C28",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "SEJSTA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "17:00",
+              "title": "Robota - táborové stavby + vlčí háj + senzorický + vešiaky + príbytky na strome",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [
+                "Gabo",
+                "Kiko"
+              ],
+              "notes": "",
+              "sourceCell": "C35",
+              "assignmentTitle": "Táborové stavby",
+              "ownerId": "adka",
+              "helperIds": [
+                "gabo",
+                "kiko"
+              ]
+            },
+            {
+              "time": "16:00",
+              "end": "18:00",
+              "title": "Byliny & Dreviny",
+              "type": "program",
+              "place": "",
+              "owner": "Paja",
+              "helpers": [
+                "Ťahač"
+              ],
+              "notes": "",
+              "sourceCell": "C43",
+              "assignmentTitle": "Byliny a dreviny",
+              "ownerId": "paja",
+              "helperIds": [
+                "tahac"
+              ]
+            },
+            {
+              "time": "17:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C47",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NÁSTUP S VYSVETLENÍM",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C50",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYENA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Večerné intuitívne hry",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [
+                "Agi"
+              ],
+              "notes": "",
+              "sourceCell": "C54",
+              "assignmentTitle": "Večerné intuitívne hry",
+              "ownerId": "adka",
+              "helperIds": [
+                "agi"
+              ]
+            },
+            {
+              "time": "20:00",
+              "end": "21:00",
+              "title": "Čitko",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C59",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 2,
+          "kitchenId": "eliska"
+        },
+        {
+          "id": "main-d",
+          "label": "utorok",
+          "date": "2026-07-21",
+          "kitchen": "Paja",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RANYAJKY",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Buddy čas + reflexie",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Cvičko",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D18",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "11:00",
+              "end": "14:00",
+              "title": "Ohne, drevo a varenie",
+              "type": "program",
+              "place": "",
+              "owner": "Paja",
+              "helpers": [
+                "Edo",
+                "Kiko"
+              ],
+              "notes": "",
+              "sourceCell": "D20",
+              "assignmentTitle": "Ohne drevo a varenie",
+              "ownerId": "paja",
+              "helperIds": [
+                "edo",
+                "kiko"
+              ]
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "ŠIESTA + úvod do knižnice",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "17:00",
+              "title": "Batikovanie",
+              "type": "program",
+              "place": "",
+              "owner": "Timka",
+              "helpers": [
+                "Agi",
+                "Tami"
+              ],
+              "notes": "",
+              "sourceCell": "D35",
+              "assignmentTitle": "Batikovanie",
+              "ownerId": "timka",
+              "helperIds": [
+                "agi",
+                "tami"
+              ]
+            },
+            {
+              "time": "16:00",
+              "end": "18:00",
+              "title": "BIGES + športy",
+              "type": "program",
+              "place": "",
+              "owner": "Pali",
+              "helpers": [
+                "Edo"
+              ],
+              "notes": "",
+              "sourceCell": "D41",
+              "assignmentTitle": "Biges",
+              "ownerId": "pali",
+              "helperIds": [
+                "edo"
+              ]
+            },
+            {
+              "time": "17:00",
+              "end": "18:00",
+              "title": "Výstup na 24h",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D47",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NASTUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYGIENA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Chill bro (staff stret)",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D54",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "Nočná hra",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [
+                "Timka",
+                "Bianka"
+              ],
+              "notes": "",
+              "sourceCell": "D60",
+              "assignmentTitle": "Nočná hra",
+              "ownerId": "adka",
+              "helperIds": [
+                "timka",
+                "bianka"
+              ]
+            },
+            {
+              "time": "21:00",
+              "end": "23:00",
+              "title": "Hviezdy",
+              "type": "program",
+              "place": "",
+              "owner": "Gabo",
+              "helpers": [
+                "Tami"
+              ],
+              "notes": "",
+              "sourceCell": "D63",
+              "assignmentTitle": "Hviezdy",
+              "ownerId": "gabo",
+              "helperIds": [
+                "tami"
+              ]
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D67",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 3,
+          "kitchenId": "paja"
+        },
+        {
+          "id": "main-e",
+          "label": "streda",
+          "date": "2026-07-22",
+          "kitchen": "Timka",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Buddy čas",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Cvičko",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E18",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "11:00",
+              "end": "13:00",
+              "title": "Voľný deň",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E20",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "12:00",
+              "end": "13:00",
+              "title": "Služby",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "ODEP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E28",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "SIEDMA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "18:00",
+              "title": "Voľný deň",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E35",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NÁŠUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYDINA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Skladanie táborovej piesne",
+              "type": "program",
+              "place": "",
+              "owner": "Pali",
+              "helpers": [
+                "Tami"
+              ],
+              "notes": "",
+              "sourceCell": "E54",
+              "assignmentTitle": "Skladanie táborovej piesne",
+              "ownerId": "pali",
+              "helperIds": [
+                "tami"
+              ]
+            },
+            {
+              "time": "20:00",
+              "end": "21:00",
+              "title": "Čitko",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E59",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 4,
+          "kitchenId": "timka"
+        },
+        {
+          "id": "main-f",
+          "label": "štvrtok",
+          "date": "2026-07-23",
+          "kitchen": "Agi",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Buddy čas",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Cvičko",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F18",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "11:00",
+              "end": "13:00",
+              "title": "Kartografia",
+              "type": "program",
+              "place": "",
+              "owner": "Ťahač",
+              "helpers": [
+                "Eliška",
+                "Luna"
+              ],
+              "notes": "",
+              "sourceCell": "F20",
+              "assignmentTitle": "Kartografia",
+              "ownerId": "tahac",
+              "helperIds": [
+                "eliska",
+                "luna"
+              ]
+            },
+            {
+              "time": "12:00",
+              "end": "13:00",
+              "title": "Služby",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "OBED",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F28",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "ŠIESTA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "17:00",
+              "title": "Dievčensko chlapčenský čas",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [
+                "Pali",
+                "Gabo",
+                "Paja",
+                "Timka",
+                "Ťahač",
+                "Agi",
+                "Edo",
+                "Bianka",
+                "Eliška",
+                "Kiko",
+                "Luna",
+                "Tami"
+              ],
+              "notes": "",
+              "sourceCell": "F35",
+              "assignmentTitle": "Dievčensko chlapčenský",
+              "ownerId": "adka",
+              "helperIds": [
+                "pali",
+                "gabo",
+                "paja",
+                "timka",
+                "tahac",
+                "agi",
+                "edo",
+                "bianka",
+                "eliska",
+                "kiko",
+                "luna",
+                "tami"
+              ]
+            },
+            {
+              "time": "17:00",
+              "end": "18:00",
+              "title": "Chill bro",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F44",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NASTUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYENA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Učenie sa pesničiek + ohník",
+              "type": "program",
+              "place": "",
+              "owner": "Pali",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F54",
+              "assignmentTitle": "Učenie sa pesničiek",
+              "ownerId": "pali",
+              "helperIds": []
+            },
+            {
+              "time": "20:00",
+              "end": "21:00",
+              "title": "Čitko",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F59",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "Prechod S",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "Vlčie sľuby",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F62",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stres",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F63",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 5,
+          "kitchenId": "agi"
+        },
+        {
+          "id": "main-g",
+          "label": "piatok",
+          "date": "2026-07-24",
+          "kitchen": "Luna",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "13:00",
+              "title": "LARP",
+              "type": "program",
+              "place": "",
+              "owner": "Gabo",
+              "helpers": [
+                "Paja",
+                "Ťahač",
+                "Agi",
+                "Edo",
+                "Kiko"
+              ],
+              "notes": "",
+              "sourceCell": "G16",
+              "assignmentTitle": "LARP",
+              "ownerId": "gabo",
+              "helperIds": [
+                "paja",
+                "tahac",
+                "agi",
+                "edo",
+                "kiko"
+              ]
+            },
+            {
+              "time": "12:00",
+              "end": "13:00",
+              "title": "Služby",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "OBJED",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G28",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "SIEDMA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "18:00",
+              "title": "LARP",
+              "type": "program",
+              "place": "",
+              "owner": "Gabo",
+              "helpers": [
+                "Paja",
+                "Ťahač",
+                "Agi",
+                "Edo",
+                "Kiko"
+              ],
+              "notes": "",
+              "sourceCell": "G35",
+              "assignmentTitle": "LARP",
+              "ownerId": "gabo",
+              "helperIds": [
+                "paja",
+                "tahac",
+                "agi",
+                "edo",
+                "kiko"
+              ]
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NASTUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYGIENA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Duchovná aktivitka",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [
+                "Pali"
+              ],
+              "notes": "",
+              "sourceCell": "G54",
+              "assignmentTitle": "Duchovná aktivita",
+              "ownerId": "adka",
+              "helperIds": [
+                "pali"
+              ]
+            },
+            {
+              "time": "20:00",
+              "end": "21:00",
+              "title": "Čitko",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G59",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 6,
+          "kitchenId": "luna"
+        },
+        {
+          "id": "main-h",
+          "label": "sobota",
+          "date": "2026-07-25",
+          "kitchen": "Edo",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Buddy čas",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Cvičko",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H18",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "11:00",
+              "end": "13:00",
+              "title": "Vymenené doobedie",
+              "type": "režim",
+              "place": "",
+              "owner": "Eliška",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H20",
+              "assignmentTitle": "Vymenené doobedie",
+              "ownerId": "eliska",
+              "helperIds": []
+            },
+            {
+              "time": "12:00",
+              "end": "13:00",
+              "title": "Služby",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "OBJED",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H28",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "SEJSTA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "17:00",
+              "title": "Kupkanye + MASTER PIERKO",
+              "type": "program",
+              "place": "",
+              "owner": "Paja",
+              "helpers": [
+                "Agi",
+                "Luna"
+              ],
+              "notes": "",
+              "sourceCell": "H35",
+              "assignmentTitle": "Master pierko",
+              "ownerId": "paja",
+              "helperIds": [
+                "agi",
+                "luna"
+              ]
+            },
+            {
+              "time": "16:00",
+              "end": "18:00",
+              "title": "Robota + prídu rodičia",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H41",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NÁŠUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYDINA",
+              "type": "režim",
+              "place": "",
+              "owner": "Timka",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H52",
+              "assignmentTitle": "Rodina",
+              "ownerId": "timka",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Táborák s woodcraftom",
+              "type": "program",
+              "place": "",
+              "owner": "Pali",
+              "helpers": [
+                "Ťahač",
+                "Edo"
+              ],
+              "notes": "",
+              "sourceCell": "H54",
+              "assignmentTitle": "Táborák s woodcraftom",
+              "ownerId": "pali",
+              "helperIds": [
+                "tahac",
+                "edo"
+              ]
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 7,
+          "kitchenId": "edo"
+        },
+        {
+          "id": "main-i",
+          "label": "nedeľa",
+          "date": "2026-07-26",
+          "kitchen": "Strýko",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "13:00",
+              "title": "Návštevný deň",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "12:00",
+              "end": "13:00",
+              "title": "Služby",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "OBJED",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I28",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "ôSMA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "17:00",
+              "title": "Športy",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I35",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "16:00",
+              "end": "18:00",
+              "title": "Vodný program",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I41",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NASTUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYENA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Dzive Labute majú talent",
+              "type": "program",
+              "place": "",
+              "owner": "Timka",
+              "helpers": [
+                "Agi",
+                "Tami"
+              ],
+              "notes": "",
+              "sourceCell": "I54",
+              "assignmentTitle": "Dzive Labute majú talent",
+              "ownerId": "timka",
+              "helperIds": [
+                "agi",
+                "tami"
+              ]
+            },
+            {
+              "time": "20:00",
+              "end": "21:00",
+              "title": "Čitko",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I59",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stres",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 8,
+          "kitchenId": "stryko"
+        },
+        {
+          "id": "main-j",
+          "label": "pondelok",
+          "date": "2026-07-27",
+          "kitchen": "Aďka",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Buddy čas",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Cvičko",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J18",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "11:00",
+              "end": "21:00",
+              "title": "SURVIVAL",
+              "type": "survival",
+              "place": "",
+              "owner": "Gabo",
+              "helpers": [
+                "Timka",
+                "Ťahač",
+                "Edo",
+                "Eliška"
+              ],
+              "notes": "",
+              "sourceCell": "J20",
+              "assignmentTitle": "Survival",
+              "ownerId": "gabo",
+              "helperIds": [
+                "timka",
+                "tahac",
+                "edo",
+                "eliska"
+              ]
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIELKA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "Nočná hra",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J63",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 9,
+          "kitchenId": "adka"
+        },
+        {
+          "id": "main-k",
+          "label": "utorok",
+          "date": "2026-07-28",
+          "kitchen": "Bianka",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "18:00",
+              "title": "SURVIVAL",
+              "type": "survival",
+              "place": "",
+              "owner": "Gabo",
+              "helpers": [
+                "Timka",
+                "Ťahač",
+                "Edo",
+                "Eliška"
+              ],
+              "notes": "",
+              "sourceCell": "K6",
+              "assignmentTitle": "Survival",
+              "ownerId": "gabo",
+              "helperIds": [
+                "timka",
+                "tahac",
+                "edo",
+                "eliska"
+              ]
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NÁŠUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYDINA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Chill + Buddy time",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K54",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "20:00",
+              "end": "21:00",
+              "title": "Čitko",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K59",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "K65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 10,
+          "kitchenId": "bianka"
+        },
+        {
+          "id": "main-l",
+          "label": "streda",
+          "date": "2026-07-29",
+          "kitchen": "Tami",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "13:00",
+              "title": "SPARTA",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [
+                "Bianka"
+              ],
+              "notes": "",
+              "sourceCell": "L16",
+              "assignmentTitle": "SPARTA",
+              "ownerId": "adka",
+              "helperIds": [
+                "bianka"
+              ]
+            },
+            {
+              "time": "12:00",
+              "end": "13:00",
+              "title": "Služby",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "OBED",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L28",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "ŠIESTA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L31",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "17:00",
+              "title": "Robota",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L35",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "16:00",
+              "end": "17:00",
+              "title": "Kupkanye",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L41",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "17:00",
+              "end": "18:00",
+              "title": "Vyhodnotenie a ceny",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L44",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NASTUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYENA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Táborák",
+              "type": "program",
+              "place": "",
+              "owner": "Gabo",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L54",
+              "assignmentTitle": "Táborák",
+              "ownerId": "gabo",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "Sľuby",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "Prechod R",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L62",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "staff stret",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L63",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 11,
+          "kitchenId": "tami"
+        },
+        {
+          "id": "main-m",
+          "label": "štvrtok",
+          "date": "2026-07-30",
+          "kitchen": "",
+          "theme": "",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "11:00",
+              "title": "Spätná väzba",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "13:00",
+              "title": "Pratanye",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M19",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "12:00",
+              "end": "14:00",
+              "title": "Spomíname",
+              "type": "program",
+              "place": "",
+              "owner": "Aďka",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M25",
+              "assignmentTitle": "Spomíname",
+              "ownerId": "adka",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "14:00",
+              "title": "OBED",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M29",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "15:00",
+              "title": "Rozlúčka s miestom",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M32",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "15:00",
+              "title": "SLOVO NA CESTU",
+              "type": "porada",
+              "place": "",
+              "owner": "Pali",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M34",
+              "assignmentTitle": "Slovo na cestu",
+              "ownerId": "pali",
+              "helperIds": []
+            },
+            {
+              "time": "15:00",
+              "end": "22:00",
+              "title": "Cesta domov",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M36",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "kto?",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M61",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "22:00",
+              "end": "23:00",
+              "title": "Východ hviezd",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M65",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 12,
+          "kitchenId": ""
+        }
+      ]
+    },
+    {
+      "id": "survival",
+      "title": "Matica Survival",
+      "days": [
+        {
+          "id": "survival-b",
+          "label": "pondelok",
+          "date": "2026-07-27",
+          "kitchen": "Aďka",
+          "theme": "Survival",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "08:00",
+              "title": "Budíček",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "NÁSTUP",
+              "type": "porada",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B11",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "09:00",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "RAŇAJKY",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B12",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "10:00",
+              "title": "ZAMYSLENIE",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B14",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Buddy čas",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B16",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Cvičko",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B18",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "11:00",
+              "end": "13:00",
+              "title": "SURVIVAL - začiatok, stavanie prístreškov",
+              "type": "survival",
+              "place": "",
+              "owner": "Gabo",
+              "helpers": [
+                "Timka",
+                "Ťahač",
+                "Edo",
+                "Eliška"
+              ],
+              "notes": "",
+              "sourceCell": "B20",
+              "assignmentTitle": "Survival",
+              "ownerId": "gabo",
+              "helperIds": [
+                "timka",
+                "tahac",
+                "edo",
+                "eliska"
+              ]
+            },
+            {
+              "time": "12:00",
+              "end": "14:00",
+              "title": "Príprava obeda",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "OBED",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B30",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "18:00",
+              "title": "Stavanie prístreškov",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B33",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "17:00",
+              "end": "18:00",
+              "title": "Príprava večere",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B45",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "Paja",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B48",
+              "assignmentTitle": "Dôvera",
+              "ownerId": "paja",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "21:00",
+              "title": "Ohnivé hry",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIELKA",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B60",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "Nočná hra",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B61",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 9,
+          "kitchenId": "adka"
+        },
+        {
+          "id": "survival-c",
+          "label": "utorok",
+          "date": "2026-07-28",
+          "kitchen": "Bianka",
+          "theme": "Survival",
+          "items": [
+            {
+              "time": "07:00",
+              "end": "09:00",
+              "title": "BHR",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C6",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:00",
+              "end": "10:00",
+              "title": "Hung(a)ry Games - raňajky a obed",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C9",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "09:00",
+              "end": "11:00",
+              "title": "RAŇAJKY  + čaj",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C13",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "10:00",
+              "end": "11:00",
+              "title": "Obľúbená hra",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C17",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "11:00",
+              "end": "13:00",
+              "title": "Mapovanie okolia + prístreškov",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C20",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "12:00",
+              "end": "14:00",
+              "title": "Príprava obeda",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C26",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "13:00",
+              "end": "15:00",
+              "title": "OBED",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C30",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "14:00",
+              "end": "17:00",
+              "title": "CTF",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C33",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "16:00",
+              "end": "18:00",
+              "title": "Likvidácia",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C41",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "17:00",
+              "end": "18:00",
+              "title": "Prechádzka na kanné",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C45",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "večera",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C48",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "18:00",
+              "end": "19:00",
+              "title": "NÁŠUP",
+              "type": "program",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C51",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "20:00",
+              "title": "HYDINA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C52",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "19:00",
+              "end": "21:00",
+              "title": "Chill + Buddy time",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C54",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "20:00",
+              "end": "21:00",
+              "title": "Čitko",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C59",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "21:00",
+              "end": "22:00",
+              "title": "VEČIERKA",
+              "type": "režim",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C60",
+              "ownerId": "",
+              "helperIds": []
+            }
+          ],
+          "dayNumber": 10,
+          "kitchenId": "bianka"
+        }
+      ]
+    }
+  ],
+  "responsibilities": [
+    {
+      "title": "Tour de tábor - pravidlá",
+      "owner": "Ťahač",
+      "backup": "Bianka",
+      "helpers": [
+        "Bianka",
+        "Eliška"
+      ],
+      "cadence": "1. deň",
+      "status": "Priradené",
+      "details": "Ťahač, Bianka, Eliška",
+      "ownerId": "tahac",
+      "backupId": "bianka",
+      "helperIds": [
+        "bianka",
+        "eliska"
+      ]
+    },
+    {
+      "title": "Ice breaker",
+      "owner": "Luna",
+      "backup": "",
+      "helpers": [],
+      "cadence": "1. deň",
+      "status": "Priradené",
+      "details": "Luna",
+      "ownerId": "luna",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Táborák s menami - Predstavenie pierok",
+      "owner": "Pali",
+      "backup": "Edo",
+      "helpers": [
+        "Edo",
+        "Eliška"
+      ],
+      "cadence": "1. deň",
+      "status": "Priradené",
+      "details": "Pali, Edo, Eliška",
+      "ownerId": "pali",
+      "backupId": "edo",
+      "helperIds": [
+        "edo",
+        "eliska"
+      ]
+    },
+    {
+      "title": "Cvičko - vstup",
+      "owner": "Aďka",
+      "backup": "Bianka",
+      "helpers": [
+        "Bianka"
+      ],
+      "cadence": "2. deň",
+      "status": "Priradené",
+      "details": "Aďka, Bianka",
+      "ownerId": "adka",
+      "backupId": "bianka",
+      "helperIds": [
+        "bianka"
+      ]
+    },
+    {
+      "title": "Služby - úvod",
+      "owner": "Timka",
+      "backup": "",
+      "helpers": [],
+      "cadence": "2. deň",
+      "status": "Priradené",
+      "details": "Timka",
+      "ownerId": "timka",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Táborové stavby",
+      "owner": "Aďka",
+      "backup": "Gabo",
+      "helpers": [
+        "Gabo",
+        "Kiko"
+      ],
+      "cadence": "2. deň",
+      "status": "Priradené",
+      "details": "Aďka, Gabo, Kiko",
+      "ownerId": "adka",
+      "backupId": "gabo",
+      "helperIds": [
+        "gabo",
+        "kiko"
+      ]
+    },
+    {
+      "title": "Byliny a dreviny",
+      "owner": "Paja",
+      "backup": "Ťahač",
+      "helpers": [
+        "Ťahač"
+      ],
+      "cadence": "2. deň",
+      "status": "Priradené",
+      "details": "Paja, Ťahač",
+      "ownerId": "paja",
+      "backupId": "tahac",
+      "helperIds": [
+        "tahac"
+      ]
+    },
+    {
+      "title": "Večerné intuitívne hry",
+      "owner": "Aďka",
+      "backup": "Agi",
+      "helpers": [
+        "Agi"
+      ],
+      "cadence": "2. deň",
+      "status": "Priradené",
+      "details": "Aďka, Agi",
+      "ownerId": "adka",
+      "backupId": "agi",
+      "helperIds": [
+        "agi"
+      ]
+    },
+    {
+      "title": "Ohne drevo a varenie",
+      "owner": "Paja",
+      "backup": "Edo",
+      "helpers": [
+        "Edo",
+        "Kiko"
+      ],
+      "cadence": "3. deň",
+      "status": "Priradené",
+      "details": "Paja, Edo, Kiko",
+      "ownerId": "paja",
+      "backupId": "edo",
+      "helperIds": [
+        "edo",
+        "kiko"
+      ]
+    },
+    {
+      "title": "Batikovanie",
+      "owner": "Timka",
+      "backup": "Agi",
+      "helpers": [
+        "Agi",
+        "Tami"
+      ],
+      "cadence": "3. deň",
+      "status": "Priradené",
+      "details": "Timka, Agi, Tami",
+      "ownerId": "timka",
+      "backupId": "agi",
+      "helperIds": [
+        "agi",
+        "tami"
+      ]
+    },
+    {
+      "title": "Biges",
+      "owner": "Pali",
+      "backup": "Edo",
+      "helpers": [
+        "Edo"
+      ],
+      "cadence": "3. deň",
+      "status": "Priradené",
+      "details": "Pali, Edo",
+      "ownerId": "pali",
+      "backupId": "edo",
+      "helperIds": [
+        "edo"
+      ]
+    },
+    {
+      "title": "24h na strome",
+      "owner": "Agi",
+      "backup": "",
+      "helpers": [],
+      "cadence": "3. deň",
+      "status": "Priradené",
+      "details": "Agi",
+      "ownerId": "agi",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Nočná hra",
+      "owner": "Aďka",
+      "backup": "Timka",
+      "helpers": [
+        "Timka",
+        "Bianka"
+      ],
+      "cadence": "3. deň",
+      "status": "Priradené",
+      "details": "Aďka, Timka, Bianka",
+      "ownerId": "adka",
+      "backupId": "timka",
+      "helperIds": [
+        "timka",
+        "bianka"
+      ]
+    },
+    {
+      "title": "Hviezdy",
+      "owner": "Gabo",
+      "backup": "Tami",
+      "helpers": [
+        "Tami"
+      ],
+      "cadence": "3. deň",
+      "status": "Priradené",
+      "details": "Gabo, Tami",
+      "ownerId": "gabo",
+      "backupId": "tami",
+      "helperIds": [
+        "tami"
+      ]
+    },
+    {
+      "title": "Skladanie táborovej piesne",
+      "owner": "Pali",
+      "backup": "Tami",
+      "helpers": [
+        "Tami"
+      ],
+      "cadence": "4. deň",
+      "status": "Priradené",
+      "details": "Pali, Tami",
+      "ownerId": "pali",
+      "backupId": "tami",
+      "helperIds": [
+        "tami"
+      ]
+    },
+    {
+      "title": "Kartografia",
+      "owner": "Ťahač",
+      "backup": "Eliška",
+      "helpers": [
+        "Eliška",
+        "Luna"
+      ],
+      "cadence": "5. deň",
+      "status": "Priradené",
+      "details": "Ťahač, Eliška, Luna",
+      "ownerId": "tahac",
+      "backupId": "eliska",
+      "helperIds": [
+        "eliska",
+        "luna"
+      ]
+    },
+    {
+      "title": "Dievčensko chlapčenský",
+      "owner": "Aďka",
+      "backup": "Pali",
+      "helpers": [
+        "Pali",
+        "Gabo",
+        "Paja",
+        "Timka",
+        "Ťahač",
+        "Agi",
+        "Edo",
+        "Bianka",
+        "Eliška",
+        "Kiko",
+        "Luna",
+        "Tami"
+      ],
+      "cadence": "5. deň",
+      "status": "Priradené",
+      "details": "Aďka, Pali, Gabo, Paja, Timka, Ťahač, Agi, Edo, Bianka, Eliška, Kiko, Luna, Tami",
+      "ownerId": "adka",
+      "backupId": "pali",
+      "helperIds": [
+        "pali",
+        "gabo",
+        "paja",
+        "timka",
+        "tahac",
+        "agi",
+        "edo",
+        "bianka",
+        "eliska",
+        "kiko",
+        "luna",
+        "tami"
+      ]
+    },
+    {
+      "title": "Učenie sa pesničiek",
+      "owner": "Pali",
+      "backup": "",
+      "helpers": [],
+      "cadence": "5. deň",
+      "status": "Priradené",
+      "details": "Pali",
+      "ownerId": "pali",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "LARP",
+      "owner": "Gabo",
+      "backup": "Paja",
+      "helpers": [
+        "Paja",
+        "Ťahač",
+        "Agi",
+        "Edo",
+        "Kiko"
+      ],
+      "cadence": "6. deň",
+      "status": "Priradené",
+      "details": "Gabo, Paja, Ťahač, Agi, Edo, Kiko",
+      "ownerId": "gabo",
+      "backupId": "paja",
+      "helperIds": [
+        "paja",
+        "tahac",
+        "agi",
+        "edo",
+        "kiko"
+      ]
+    },
+    {
+      "title": "Duchovná aktivita",
+      "owner": "Aďka",
+      "backup": "Pali",
+      "helpers": [
+        "Pali"
+      ],
+      "cadence": "6. deň",
+      "status": "Priradené",
+      "details": "Aďka, Pali",
+      "ownerId": "adka",
+      "backupId": "pali",
+      "helperIds": [
+        "pali"
+      ]
+    },
+    {
+      "title": "Vymenené doobedie",
+      "owner": "Eliška",
+      "backup": "",
+      "helpers": [],
+      "cadence": "7. deň",
+      "status": "Priradené",
+      "details": "Eliška",
+      "ownerId": "eliska",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Master pierko",
+      "owner": "Paja",
+      "backup": "Agi",
+      "helpers": [
+        "Agi",
+        "Luna"
+      ],
+      "cadence": "7. deň",
+      "status": "Priradené",
+      "details": "Paja, Agi, Luna",
+      "ownerId": "paja",
+      "backupId": "agi",
+      "helperIds": [
+        "agi",
+        "luna"
+      ]
+    },
+    {
+      "title": "Táborák s woodcraftom",
+      "owner": "Pali",
+      "backup": "Ťahač",
+      "helpers": [
+        "Ťahač",
+        "Edo"
+      ],
+      "cadence": "7. deň",
+      "status": "Priradené",
+      "details": "Pali, Ťahač, Edo",
+      "ownerId": "pali",
+      "backupId": "tahac",
+      "helperIds": [
+        "tahac",
+        "edo"
+      ]
+    },
+    {
+      "title": "Omša - Alt",
+      "owner": "Pali",
+      "backup": "Timka",
+      "helpers": [
+        "Timka"
+      ],
+      "cadence": "8. deň",
+      "status": "Priradené",
+      "details": "Pali, Timka",
+      "ownerId": "pali",
+      "backupId": "timka",
+      "helperIds": [
+        "timka"
+      ]
+    },
+    {
+      "title": "Dzive Labute majú talent",
+      "owner": "Timka",
+      "backup": "Agi",
+      "helpers": [
+        "Agi",
+        "Tami"
+      ],
+      "cadence": "8. deň",
+      "status": "Priradené",
+      "details": "Timka, Agi, Tami",
+      "ownerId": "timka",
+      "backupId": "agi",
+      "helperIds": [
+        "agi",
+        "tami"
+      ]
+    },
+    {
+      "title": "Survival",
+      "owner": "Gabo",
+      "backup": "Timka",
+      "helpers": [
+        "Timka",
+        "Ťahač",
+        "Edo",
+        "Eliška"
+      ],
+      "cadence": "9. deň",
+      "status": "Priradené",
+      "details": "Gabo, Timka, Ťahač, Edo, Eliška",
+      "ownerId": "gabo",
+      "backupId": "timka",
+      "helperIds": [
+        "timka",
+        "tahac",
+        "edo",
+        "eliska"
+      ]
+    },
+    {
+      "title": "Survival",
+      "owner": "Gabo",
+      "backup": "Timka",
+      "helpers": [
+        "Timka",
+        "Ťahač",
+        "Edo",
+        "Eliška"
+      ],
+      "cadence": "10. deň",
+      "status": "Priradené",
+      "details": "Gabo, Timka, Ťahač, Edo, Eliška",
+      "ownerId": "gabo",
+      "backupId": "timka",
+      "helperIds": [
+        "timka",
+        "tahac",
+        "edo",
+        "eliska"
+      ]
+    },
+    {
+      "title": "SPARTA",
+      "owner": "Aďka",
+      "backup": "Bianka",
+      "helpers": [
+        "Bianka"
+      ],
+      "cadence": "11. deň",
+      "status": "Priradené",
+      "details": "Aďka, Bianka",
+      "ownerId": "adka",
+      "backupId": "bianka",
+      "helperIds": [
+        "bianka"
+      ]
+    },
+    {
+      "title": "Táborák",
+      "owner": "Gabo",
+      "backup": "",
+      "helpers": [],
+      "cadence": "11. deň",
+      "status": "Priradené",
+      "details": "Gabo",
+      "ownerId": "gabo",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Spomíname",
+      "owner": "Aďka",
+      "backup": "",
+      "helpers": [],
+      "cadence": "12. deň",
+      "status": "Priradené",
+      "details": "Aďka",
+      "ownerId": "adka",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Nechaj sa viesť",
+      "owner": "Bianka",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 2",
+      "status": "Priradené",
+      "details": "Bianka",
+      "ownerId": "bianka",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Vďačnosť za prírodu",
+      "owner": "Tami",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 3",
+      "status": "Priradené",
+      "details": "Tami",
+      "ownerId": "tami",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Využívaj čas",
+      "owner": "Ťahač",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 4",
+      "status": "Priradené",
+      "details": "Ťahač",
+      "ownerId": "tahac",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Výnimočnosť",
+      "owner": "Agi",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 5",
+      "status": "Priradené",
+      "details": "Agi",
+      "ownerId": "agi",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "LARP",
+      "owner": "Edo",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 6",
+      "status": "Priradené",
+      "details": "Edo",
+      "ownerId": "edo",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Rodina",
+      "owner": "Timka",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 7",
+      "status": "Priradené",
+      "details": "Timka",
+      "ownerId": "timka",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Dôvera",
+      "owner": "Paja",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 9",
+      "status": "Priradené",
+      "details": "Paja",
+      "ownerId": "paja",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Sila a česť",
+      "owner": "Gabo",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 11",
+      "status": "Priradené",
+      "details": "Gabo",
+      "ownerId": "gabo",
+      "backupId": "",
+      "helperIds": []
+    },
+    {
+      "title": "Slovo na cestu",
+      "owner": "Pali",
+      "backup": "",
+      "helpers": [],
+      "cadence": "Zamyslenie deň 12",
+      "status": "Priradené",
+      "details": "Pali",
+      "ownerId": "pali",
+      "backupId": "",
+      "helperIds": []
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Dotiahnuť tech osobu",
+      "owner": "Pali",
+      "status": "Otvorené",
+      "horizon": "Krátkodobé",
+      "details": "",
+      "ownerId": "pali"
+    },
+    {
+      "title": "Nástenka z technickej stránky",
+      "owner": "Edo",
+      "status": "Priradené",
+      "horizon": "Dlhodobé",
+      "details": "",
+      "ownerId": "edo"
+    },
+    {
+      "title": "Dotiahnuť s Tami čítanie na tábore",
+      "owner": "Pali",
+      "status": "Otvorené",
+      "horizon": "Krátkodobé",
+      "details": "Spolupráca: Tami",
+      "ownerId": "pali"
+    },
+    {
+      "title": "Ozvať sa Aďke o obálky na poštu",
+      "owner": "Timka",
+      "status": "Otvorené",
+      "horizon": "Krátkodobé",
+      "details": "",
+      "ownerId": "timka"
+    },
+    {
+      "title": "Ozvať sa Aďke o knižnicu",
+      "owner": "Gabo",
+      "status": "Otvorené",
+      "horizon": "Krátkodobé",
+      "details": "",
+      "ownerId": "gabo"
+    },
+    {
+      "title": "S Benjim odkomunikovať Lunterky",
+      "owner": "Aďka",
+      "status": "Otvorené",
+      "horizon": "Krátkodobé",
+      "details": "",
+      "ownerId": "adka"
+    },
+    {
+      "title": "Napísať zoznam bangerov a poslať hudobnej skupine",
+      "owner": "Pali",
+      "status": "Otvorené",
+      "horizon": "Krátkodobé",
+      "details": "",
+      "ownerId": "pali"
+    }
+  ],
+  "staffRoles": [
+    {
+      "title": "Plánovačka",
+      "people": [
+        "Aďka",
+        "Tami",
+        "Bia",
+        "Agi",
+        "Raja",
+        "Gabo",
+        "Edo",
+        "Eliška",
+        "Filip",
+        "Timka",
+        "Pali"
+      ],
+      "details": "",
+      "personIds": [
+        "adka",
+        "tami",
+        "bia",
+        "agi",
+        "raja",
+        "gabo",
+        "edo",
+        "eliska",
+        "filip",
+        "timka",
+        "pali"
+      ]
+    },
+    {
+      "title": "Plánovačka online",
+      "people": [
+        "Kiťo"
+      ],
+      "details": "",
+      "personIds": [
+        "kito"
+      ]
+    },
+    {
+      "title": "Staff - program",
+      "people": [
+        "Aďka",
+        "Tami",
+        "Bia",
+        "Agi",
+        "Raja",
+        "Edo",
+        "Eliška",
+        "Ťahač",
+        "Timka",
+        "Luna",
+        "Kiko"
+      ],
+      "details": "",
+      "personIds": [
+        "adka",
+        "tami",
+        "bia",
+        "agi",
+        "raja",
+        "edo",
+        "eliska",
+        "tahac",
+        "timka",
+        "luna",
+        "kiko"
+      ]
+    },
+    {
+      "title": "Hlavný kuchár",
+      "people": [
+        "Benji"
+      ],
+      "details": "",
+      "personIds": [
+        "benji"
+      ]
+    },
+    {
+      "title": "Kuchyňa",
+      "people": [
+        "Táňa",
+        "Anet"
+      ],
+      "details": "Táňa 20-26.7.; Anet 26-30.7. maybe",
+      "personIds": [
+        "tana",
+        "anet"
+      ]
+    },
+    {
+      "title": "Zdravotník",
+      "people": [
+        "Aďka",
+        "Marianka"
+      ],
+      "details": "Marianka 27-29.7.",
+      "personIds": [
+        "adka",
+        "marianka"
+      ]
+    },
+    {
+      "title": "Technická výpomoc",
+      "people": [
+        "Gabo",
+        "Agi",
+        "Edo"
+      ],
+      "details": "Agi + Edo shadowing",
+      "personIds": [
+        "gabo",
+        "agi",
+        "edo"
+      ]
+    },
+    {
+      "title": "Puťák - vĺčatá",
+      "people": [
+        "3li",
+        "Ťahač",
+        "Bia",
+        "Tami",
+        "Benji"
+      ],
+      "details": "1-3.7.; Benji otázne",
+      "personIds": [
+        "3li",
+        "tahac",
+        "bia",
+        "tami",
+        "benji"
+      ]
+    },
+    {
+      "title": "Puťák - skauti",
+      "people": [
+        "Timka",
+        "Agi",
+        "Edo",
+        "Gabo"
+      ],
+      "details": "1-3.7.",
+      "personIds": [
+        "timka",
+        "agi",
+        "edo",
+        "gabo"
+      ]
+    },
+    {
+      "title": "Puťák - rangeri",
+      "people": [
+        "3li",
+        "Ťahač",
+        "Bianka",
+        "Ella",
+        "Tami",
+        "John",
+        "Timka",
+        "Agi",
+        "Edo",
+        "Jamaha"
+      ],
+      "details": "3-5.7. + nové",
+      "personIds": [
+        "3li",
+        "tahac",
+        "bianka",
+        "ella",
+        "tami",
+        "john",
+        "timka",
+        "agi",
+        "edo",
+        "jamaha"
+      ]
+    },
+    {
+      "title": "Programový vodca",
+      "people": [
+        "Eliška",
+        "Aďka"
+      ],
+      "details": "Aďka super",
+      "personIds": [
+        "eliska",
+        "adka"
+      ]
+    },
+    {
+      "title": "Táborový vodca",
+      "people": [
+        "Pali",
+        "Bia",
+        "Filip",
+        "Paja"
+      ],
+      "details": "Bia + Filip + Paja shadowing",
+      "personIds": [
+        "pali",
+        "bia",
+        "filip",
+        "paja"
+      ]
+    },
+    {
+      "title": "Zástupca vodcu tábora",
+      "people": [
+        "Aďka"
+      ],
+      "details": "",
+      "personIds": [
+        "adka"
+      ]
+    },
+    {
+      "title": "Bodovanie + nástenkár",
+      "people": [
+        "Tamarka",
+        "Edo"
+      ],
+      "details": "Aj podsady; Edo tech nástenkár",
+      "personIds": [
+        "tamarka",
+        "edo"
+      ]
+    },
+    {
+      "title": "Služby + skupinky",
+      "people": [
+        "Timka"
+      ],
+      "details": "Vlajková čata, kuchyňa, drevo, sanitár, nočná stráž",
+      "personIds": [
+        "timka"
+      ]
+    },
+    {
+      "title": "Nákupy",
+      "people": [
+        "Pali"
+      ],
+      "details": "Plus tech - kto môže",
+      "personIds": [
+        "pali"
+      ]
+    },
+    {
+      "title": "Auto",
+      "people": [
+        "Eliškina FABka",
+        "Oktavka"
+      ],
+      "details": "",
+      "personIds": []
+    },
+    {
+      "title": "Ekonóm",
+      "people": [
+        "Filip",
+        "Pali"
+      ],
+      "details": "Pali super",
+      "personIds": [
+        "filip",
+        "pali"
+      ]
+    },
+    {
+      "title": "Rozcvičky",
+      "people": [
+        "Bianka",
+        "Agi"
+      ],
+      "details": "Funkčné a so staffákmi",
+      "personIds": [
+        "bianka",
+        "agi"
+      ]
+    },
+    {
+      "title": "Fotograf",
+      "people": [
+        "Kiko",
+        "Paja",
+        "Tamarka",
+        "Agi"
+      ],
+      "details": "",
+      "personIds": [
+        "kiko",
+        "paja",
+        "tamarka",
+        "agi"
+      ]
+    },
+    {
+      "title": "Hygienik",
+      "people": [
+        "Zdravotník"
+      ],
+      "details": "Zdravotník riadi službu",
+      "personIds": []
+    },
+    {
+      "title": "Ceny",
+      "people": [
+        "Eliška",
+        "Aďka"
+      ],
+      "details": "",
+      "personIds": [
+        "eliska",
+        "adka"
+      ]
+    },
+    {
+      "title": "Návštevy/čiastoční",
+      "people": [
+        "Pali"
+      ],
+      "details": "",
+      "personIds": [
+        "pali"
+      ]
+    },
+    {
+      "title": "Programová ponuka",
+      "people": [
+        "Agi"
+      ],
+      "details": "",
+      "personIds": [
+        "agi"
+      ]
+    },
+    {
+      "title": "Labutie pierka",
+      "people": [
+        "Bianka",
+        "Eliška",
+        "Edo"
+      ],
+      "details": "",
+      "personIds": [
+        "bianka",
+        "eliska",
+        "edo"
+      ]
+    },
+    {
+      "title": "Ranné reflexie",
+      "people": [
+        "Raja"
+      ],
+      "details": "",
+      "personIds": [
+        "raja"
+      ]
+    },
+    {
+      "title": "Cvičko",
+      "people": [
+        "Aďka",
+        "Bianka"
+      ],
+      "details": "",
+      "personIds": [
+        "adka",
+        "bianka"
+      ]
+    },
+    {
+      "title": "Pošta",
+      "people": [
+        "Timka"
+      ],
+      "details": "",
+      "personIds": [
+        "timka"
+      ]
+    },
+    {
+      "title": "Knižnica",
+      "people": [
+        "Gabo"
+      ],
+      "details": "",
+      "personIds": [
+        "gabo"
+      ]
+    }
+  ],
+  "availability": [
+    {
+      "name": "Táňa",
+      "range": "20-26.7."
+    },
+    {
+      "name": "Luna",
+      "range": "19-26.7."
+    },
+    {
+      "name": "Marianka",
+      "range": "27-30.7."
+    },
+    {
+      "name": "Kiťo",
+      "range": "19-26.7."
+    }
+  ],
+  "announcements": [
+    "Dáta sú importované zo súboru Matica 2026.xlsx.",
+    "Survival je oddelený ako samostatná matica, aby sa nemiešal s hlavným programom.",
+    "Dátumy po 27.7. sú opravené podľa zadania: tábor končí 30.7., 31.7. už nie je tábor."
+  ],
+  "leaders": [
+    {
+      "id": "3li",
+      "name": "3li",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "agi",
+      "name": "Agi",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "anet",
+      "name": "Anet",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "adka",
+      "name": "Aďka",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "benji",
+      "name": "Benji",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "bia",
+      "name": "Bia",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "bianka",
+      "name": "Bianka",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "edo",
+      "name": "Edo",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "eliska",
+      "name": "Eliška",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "ella",
+      "name": "Ella",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "filip",
+      "name": "Filip",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "gabo",
+      "name": "Gabo",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "jamaha",
+      "name": "Jamaha",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "john",
+      "name": "John",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "kiko",
+      "name": "Kiko",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "kito",
+      "name": "Kiťo",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "luna",
+      "name": "Luna",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "marianka",
+      "name": "Marianka",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "paja",
+      "name": "Paja",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "pali",
+      "name": "Pali",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "raja",
+      "name": "Raja",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "stryko",
+      "name": "Strýko",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "tamarka",
+      "name": "Tamarka",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "tami",
+      "name": "Tami",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "timka",
+      "name": "Timka",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "tana",
+      "name": "Táňa",
+      "role": "Vedúci",
+      "phone": ""
+    },
+    {
+      "id": "tahac",
+      "name": "Ťahač",
+      "role": "Vedúci",
+      "phone": ""
+    }
+  ]
+}

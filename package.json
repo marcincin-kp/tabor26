@@ -1,10 +1,12 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "camp-leaders-board",
   "version": "1.0.0",
-  "description": "",
+  "description": "Prehľad programu a povinností pre vedúcich tábora.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "node index.js",
+    "build:pages": "sh scripts/build-pages.sh"
   },
   "private": true
 }

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Táborový dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" aria-labelledby="camp-title">
+      <div>
+        <p class="eyebrow">Interný prehľad pre vedúcich</p>
+        <h1 id="camp-title">Načítavam tábor...</h1>
+        <p class="subtitle" id="camp-subtitle"></p>
+        <div class="meta-row">
+          <span id="camp-location"></span>
+          <span id="camp-dates"></span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <span class="card-label">Najbližší bod</span>
+        <strong id="next-title">-</strong>
+        <p id="next-detail">Program sa načíta z dát.</p>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filtre programu">
+      <label>
+        Matica
+        <select id="matrix-filter"></select>
+      </label>
+      <label>
+        Deň
+        <select id="day-filter"></select>
+      </label>
+      <label>
+        Vedúci
+        <select id="leader-filter"></select>
+      </label>
+      <label>
+        Hľadať
+        <input id="search-filter" type="search" placeholder="aktivita, miesto, poznámka..." />
+      </label>
+    </section>
+
+    <section class="notice-board" id="announcements" aria-label="Dôležité oznamy"></section>
+
+    <section class="layout-grid">
+      <section class="panel schedule-panel" aria-labelledby="schedule-title">
+        <div class="section-heading">
+          <p class="eyebrow">Časová matica</p>
+          <h2 id="schedule-title">Program</h2>
+        </div>
+        <div id="schedule" class="timeline"></div>
+      </section>
+
+      <aside class="side-stack">
+        <section class="panel" aria-labelledby="tasks-title">
+          <div class="section-heading">
+            <p class="eyebrow">Krátkodobé aj dlhodobé</p>
+            <h2 id="tasks-title">Úlohy</h2>
+          </div>
+          <div id="tasks" class="task-list"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="staff-title">
+          <div class="section-heading">
+            <p class="eyebrow">Staff</p>
+            <h2 id="staff-title">Role a účasti</h2>
+          </div>
+          <div id="staff" class="staff-list"></div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <template id="empty-state-template">
+    <div class="empty-state">
+      <strong>Nič sa nenašlo.</strong>
+      <span>Skús zmeniť filtre alebo vyhľadávanie.</span>
+    </div>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
