@@ -155,6 +155,52 @@ def merge_for_cell(merges, row, col):
     return row, col, row, col
 
 
+def time_blocks(cells, merges, max_col):
+    blocks = []
+    seen = set()
+    for (row, col), value in cells.items():
+        if col not in (1, max_col) or not re.fullmatch(r'\d+(\.0)?', str(value)):
+            continue
+        hour = int(float(value))
+        if not 0 <= hour <= 24:
+            continue
+        start_row, start_col, end_row, end_col = merge_for_cell(merges, row, col)
+        key = (start_row, end_row, hour)
+        if key in seen:
+            continue
+        seen.add(key)
+        blocks.append({'start_row': start_row, 'end_row': end_row, 'hour': hour})
+    return sorted(blocks, key=lambda item: item['start_row'])
+
+
+def minutes_for_row(blocks, row, edge='start'):
+    for block in blocks:
+        if block['start_row'] <= row <= block['end_row']:
+            row_count = block['end_row'] - block['start_row'] + 1
+            offset = row - block['start_row']
+            if edge == 'end':
+                offset += 1
+            return block['hour'] * 60 + round((offset / row_count) * 60)
+
+    previous = None
+    for block in blocks:
+        if block['start_row'] <= row:
+            previous = block
+        else:
+            break
+    if previous:
+        return previous['hour'] * 60 + 60
+    return None
+
+
+def format_minutes(value):
+    if value is None:
+        return ''
+    value = max(0, min(24 * 60, value))
+    hours, minutes = divmod(value, 60)
+    return f'{hours:02d}:{minutes:02d}'
+
+
 def parse_matrix(reader, sheet_name, matrix_id, title):
     cells, merges = reader.sheet(sheet_name)
     max_col = max(col for _, col in cells.keys())
@@ -174,28 +220,7 @@ def parse_matrix(reader, sheet_name, matrix_id, title):
                 'items': [],
             })
 
-    time_rows = []
-    for (row, col), value in cells.items():
-        if col in (1, max_col) and re.fullmatch(r'\d+(\.0)?', str(value)):
-            hour = int(float(value))
-            if 0 <= hour <= 24:
-                time_rows.append((row, hour))
-    time_rows = sorted(set(time_rows))
-
-    def time_at(row):
-        previous = None
-        for time_row, hour in time_rows:
-            if time_row <= row:
-                previous = hour
-            else:
-                break
-        return previous
-
-    def time_after(row):
-        for time_row, hour in time_rows:
-            if time_row > row:
-                return hour
-        return None
+    blocks = time_blocks(cells, merges, max_col)
 
     day_by_col = {day['col']: day for day in day_columns}
     ignored_rows = {1, 2, 3, 4}
@@ -213,11 +238,11 @@ def parse_matrix(reader, sheet_name, matrix_id, title):
         if key in seen:
             continue
         seen.add(key)
-        start_hour = time_at(start_row)
-        end_hour = time_after(end_row)
+        start_minutes = minutes_for_row(blocks, start_row, 'start')
+        end_minutes = minutes_for_row(blocks, end_row, 'end')
         activity = {
-            'time': f'{start_hour:02d}:00' if start_hour is not None else '',
-            'end': f'{end_hour:02d}:00' if end_hour is not None and end_hour <= 24 else '',
+            'time': format_minutes(start_minutes),
+            'end': format_minutes(end_minutes),
             'title': value,
             'type': infer_type(value),
             'place': '',

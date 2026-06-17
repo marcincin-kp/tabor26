@@ -52,7 +52,7 @@
             },
             {
               "time": "17:00",
-              "end": "18:00",
+              "end": "17:30",
               "title": "Vybaľovanie",
               "type": "program",
               "place": "",
@@ -64,7 +64,7 @@
               "helperIds": []
             },
             {
-              "time": "17:00",
+              "time": "17:30",
               "end": "18:00",
               "title": "Ice breaker",
               "type": "program",
@@ -79,7 +79,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -91,7 +91,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NÁŠUP",
               "type": "program",
@@ -105,7 +105,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYDINA",
               "type": "režim",
               "place": "",
@@ -117,7 +117,7 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
+              "time": "19:30",
               "end": "21:00",
               "title": "Táborák s menami a pierkami",
               "type": "program",
@@ -138,7 +138,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -150,8 +150,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "staff stret",
               "type": "porada",
               "place": "",
@@ -163,8 +163,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -201,6 +201,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "C8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -213,21 +226,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "C8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -239,7 +239,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZMYSLENIE",
               "type": "program",
@@ -253,7 +253,7 @@
             },
             {
               "time": "10:00",
-              "end": "11:00",
+              "end": "10:45",
               "title": "Úvod buddy času",
               "type": "režim",
               "place": "",
@@ -265,8 +265,8 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
-              "end": "13:00",
+              "time": "10:45",
+              "end": "12:15",
               "title": "Cvičko - vstup",
               "type": "program",
               "place": "",
@@ -283,7 +283,7 @@
               ]
             },
             {
-              "time": "12:00",
+              "time": "12:15",
               "end": "13:00",
               "title": "Služby - úvod",
               "type": "logistika",
@@ -298,7 +298,7 @@
             },
             {
               "time": "13:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "OBJED",
               "type": "program",
               "place": "",
@@ -310,8 +310,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "SEJSTA",
               "type": "program",
               "place": "",
@@ -323,8 +323,8 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
-              "end": "17:00",
+              "time": "14:45",
+              "end": "16:45",
               "title": "Robota - táborové stavby + vlčí háj + senzorický + vešiaky + príbytky na strome",
               "type": "program",
               "place": "",
@@ -343,8 +343,8 @@
               ]
             },
             {
-              "time": "16:00",
-              "end": "18:00",
+              "time": "16:45",
+              "end": "17:45",
               "title": "Byliny & Dreviny",
               "type": "program",
               "place": "",
@@ -361,8 +361,8 @@
               ]
             },
             {
-              "time": "17:00",
-              "end": "19:00",
+              "time": "17:45",
+              "end": "18:30",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -374,7 +374,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:30",
               "end": "19:00",
               "title": "NÁSTUP S VYSVETLENÍM",
               "type": "porada",
@@ -388,7 +388,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYENA",
               "type": "režim",
               "place": "",
@@ -400,8 +400,8 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
-              "end": "21:00",
+              "time": "19:30",
+              "end": "20:45",
               "title": "Večerné intuitívne hry",
               "type": "program",
               "place": "",
@@ -418,7 +418,7 @@
               ]
             },
             {
-              "time": "20:00",
+              "time": "20:45",
               "end": "21:00",
               "title": "Čitko",
               "type": "režim",
@@ -432,7 +432,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -444,8 +444,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "staff stret",
               "type": "porada",
               "place": "",
@@ -457,8 +457,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -495,6 +495,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "D8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -507,21 +520,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "D8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RANYAJKY",
               "type": "program",
               "place": "",
@@ -533,7 +533,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -547,7 +547,7 @@
             },
             {
               "time": "10:00",
-              "end": "11:00",
+              "end": "10:30",
               "title": "Buddy čas + reflexie",
               "type": "režim",
               "place": "",
@@ -559,7 +559,7 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
+              "time": "10:30",
               "end": "11:00",
               "title": "Cvičko",
               "type": "program",
@@ -573,7 +573,7 @@
             },
             {
               "time": "11:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "Ohne, drevo a varenie",
               "type": "program",
               "place": "",
@@ -592,8 +592,8 @@
               ]
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "ŠIESTA + úvod do knižnice",
               "type": "program",
               "place": "",
@@ -605,8 +605,8 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
-              "end": "17:00",
+              "time": "14:45",
+              "end": "16:15",
               "title": "Batikovanie",
               "type": "program",
               "place": "",
@@ -625,8 +625,8 @@
               ]
             },
             {
-              "time": "16:00",
-              "end": "18:00",
+              "time": "16:15",
+              "end": "17:45",
               "title": "BIGES + športy",
               "type": "program",
               "place": "",
@@ -643,7 +643,7 @@
               ]
             },
             {
-              "time": "17:00",
+              "time": "17:45",
               "end": "18:00",
               "title": "Výstup na 24h",
               "type": "program",
@@ -657,7 +657,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -669,7 +669,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NASTUP",
               "type": "program",
@@ -683,7 +683,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYGIENA",
               "type": "režim",
               "place": "",
@@ -695,7 +695,7 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
+              "time": "19:30",
               "end": "21:00",
               "title": "Chill bro (staff stret)",
               "type": "porada",
@@ -709,7 +709,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:45",
               "title": "Nočná hra",
               "type": "program",
               "place": "",
@@ -728,8 +728,8 @@
               ]
             },
             {
-              "time": "21:00",
-              "end": "23:00",
+              "time": "21:45",
+              "end": "22:45",
               "title": "Hviezdy",
               "type": "program",
               "place": "",
@@ -746,7 +746,7 @@
               ]
             },
             {
-              "time": "22:00",
+              "time": "22:45",
               "end": "23:00",
               "title": "VEČIERKA",
               "type": "režim",
@@ -784,6 +784,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "E8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -796,21 +809,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "E8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -822,7 +822,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZMYSLENIE",
               "type": "program",
@@ -836,7 +836,7 @@
             },
             {
               "time": "10:00",
-              "end": "11:00",
+              "end": "10:30",
               "title": "Buddy čas",
               "type": "režim",
               "place": "",
@@ -848,7 +848,7 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
+              "time": "10:30",
               "end": "11:00",
               "title": "Cvičko",
               "type": "program",
@@ -862,7 +862,7 @@
             },
             {
               "time": "11:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "Voľný deň",
               "type": "program",
               "place": "",
@@ -874,7 +874,7 @@
               "helperIds": []
             },
             {
-              "time": "12:00",
+              "time": "12:30",
               "end": "13:00",
               "title": "Služby",
               "type": "logistika",
@@ -888,7 +888,7 @@
             },
             {
               "time": "13:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "ODEP",
               "type": "program",
               "place": "",
@@ -900,8 +900,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "SIEDMA",
               "type": "program",
               "place": "",
@@ -913,7 +913,7 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
+              "time": "14:45",
               "end": "18:00",
               "title": "Voľný deň",
               "type": "program",
@@ -927,7 +927,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -939,7 +939,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NÁŠUP",
               "type": "program",
@@ -953,7 +953,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYDINA",
               "type": "režim",
               "place": "",
@@ -965,8 +965,8 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
-              "end": "21:00",
+              "time": "19:30",
+              "end": "20:45",
               "title": "Skladanie táborovej piesne",
               "type": "program",
               "place": "",
@@ -983,7 +983,7 @@
               ]
             },
             {
-              "time": "20:00",
+              "time": "20:45",
               "end": "21:00",
               "title": "Čitko",
               "type": "režim",
@@ -997,7 +997,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -1009,8 +1009,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "staff stret",
               "type": "porada",
               "place": "",
@@ -1022,8 +1022,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -1060,6 +1060,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "F8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -1072,21 +1085,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "F8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -1098,7 +1098,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -1112,7 +1112,7 @@
             },
             {
               "time": "10:00",
-              "end": "11:00",
+              "end": "10:30",
               "title": "Buddy čas",
               "type": "režim",
               "place": "",
@@ -1124,7 +1124,7 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
+              "time": "10:30",
               "end": "11:00",
               "title": "Cvičko",
               "type": "program",
@@ -1138,7 +1138,7 @@
             },
             {
               "time": "11:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "Kartografia",
               "type": "program",
               "place": "",
@@ -1157,7 +1157,7 @@
               ]
             },
             {
-              "time": "12:00",
+              "time": "12:30",
               "end": "13:00",
               "title": "Služby",
               "type": "logistika",
@@ -1171,7 +1171,7 @@
             },
             {
               "time": "13:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "OBED",
               "type": "režim",
               "place": "",
@@ -1183,8 +1183,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "ŠIESTA",
               "type": "program",
               "place": "",
@@ -1196,7 +1196,7 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
+              "time": "14:45",
               "end": "17:00",
               "title": "Dievčensko chlapčenský čas",
               "type": "program",
@@ -1250,7 +1250,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -1262,7 +1262,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NASTUP",
               "type": "program",
@@ -1276,7 +1276,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYENA",
               "type": "režim",
               "place": "",
@@ -1288,8 +1288,8 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
-              "end": "21:00",
+              "time": "19:30",
+              "end": "20:45",
               "title": "Učenie sa pesničiek + ohník",
               "type": "program",
               "place": "",
@@ -1302,7 +1302,7 @@
               "helperIds": []
             },
             {
-              "time": "20:00",
+              "time": "20:45",
               "end": "21:00",
               "title": "Čitko",
               "type": "režim",
@@ -1316,7 +1316,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -1328,8 +1328,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "Prechod S",
               "type": "program",
               "place": "",
@@ -1341,8 +1341,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:30",
+              "end": "21:45",
               "title": "Vlčie sľuby",
               "type": "program",
               "place": "",
@@ -1354,7 +1354,7 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
+              "time": "21:45",
               "end": "22:00",
               "title": "staff stres",
               "type": "program",
@@ -1367,8 +1367,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -1405,6 +1405,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "G8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -1417,21 +1430,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "G8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -1443,7 +1443,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -1457,7 +1457,7 @@
             },
             {
               "time": "10:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "LARP",
               "type": "program",
               "place": "",
@@ -1482,7 +1482,7 @@
               ]
             },
             {
-              "time": "12:00",
+              "time": "12:30",
               "end": "13:00",
               "title": "Služby",
               "type": "logistika",
@@ -1496,7 +1496,7 @@
             },
             {
               "time": "13:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "OBJED",
               "type": "program",
               "place": "",
@@ -1508,8 +1508,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "SIEDMA",
               "type": "program",
               "place": "",
@@ -1521,7 +1521,7 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
+              "time": "14:45",
               "end": "18:00",
               "title": "LARP",
               "type": "program",
@@ -1548,7 +1548,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -1560,7 +1560,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NASTUP",
               "type": "program",
@@ -1574,7 +1574,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYGIENA",
               "type": "režim",
               "place": "",
@@ -1586,8 +1586,8 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
-              "end": "21:00",
+              "time": "19:30",
+              "end": "20:45",
               "title": "Duchovná aktivitka",
               "type": "program",
               "place": "",
@@ -1604,7 +1604,7 @@
               ]
             },
             {
-              "time": "20:00",
+              "time": "20:45",
               "end": "21:00",
               "title": "Čitko",
               "type": "režim",
@@ -1618,7 +1618,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -1630,8 +1630,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "staff stret",
               "type": "porada",
               "place": "",
@@ -1643,8 +1643,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -1681,6 +1681,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "H8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -1693,21 +1706,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "H8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -1719,7 +1719,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -1733,7 +1733,7 @@
             },
             {
               "time": "10:00",
-              "end": "11:00",
+              "end": "10:30",
               "title": "Buddy čas",
               "type": "režim",
               "place": "",
@@ -1745,7 +1745,7 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
+              "time": "10:30",
               "end": "11:00",
               "title": "Cvičko",
               "type": "program",
@@ -1759,7 +1759,7 @@
             },
             {
               "time": "11:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "Vymenené doobedie",
               "type": "režim",
               "place": "",
@@ -1772,7 +1772,7 @@
               "helperIds": []
             },
             {
-              "time": "12:00",
+              "time": "12:30",
               "end": "13:00",
               "title": "Služby",
               "type": "logistika",
@@ -1786,7 +1786,7 @@
             },
             {
               "time": "13:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "OBJED",
               "type": "program",
               "place": "",
@@ -1798,8 +1798,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "SEJSTA",
               "type": "program",
               "place": "",
@@ -1811,8 +1811,8 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
-              "end": "17:00",
+              "time": "14:45",
+              "end": "16:15",
               "title": "Kupkanye + MASTER PIERKO",
               "type": "program",
               "place": "",
@@ -1831,7 +1831,7 @@
               ]
             },
             {
-              "time": "16:00",
+              "time": "16:15",
               "end": "18:00",
               "title": "Robota + prídu rodičia",
               "type": "program",
@@ -1845,7 +1845,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -1857,7 +1857,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NÁŠUP",
               "type": "program",
@@ -1871,7 +1871,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYDINA",
               "type": "režim",
               "place": "",
@@ -1884,7 +1884,7 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
+              "time": "19:30",
               "end": "21:00",
               "title": "Táborák s woodcraftom",
               "type": "program",
@@ -1905,7 +1905,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -1917,8 +1917,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "staff stret",
               "type": "porada",
               "place": "",
@@ -1930,8 +1930,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -1968,6 +1968,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "I8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -1980,21 +1993,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "I8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -2006,7 +2006,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -2020,7 +2020,7 @@
             },
             {
               "time": "10:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "Návštevný deň",
               "type": "program",
               "place": "",
@@ -2032,7 +2032,7 @@
               "helperIds": []
             },
             {
-              "time": "12:00",
+              "time": "12:30",
               "end": "13:00",
               "title": "Služby",
               "type": "logistika",
@@ -2046,7 +2046,7 @@
             },
             {
               "time": "13:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "OBJED",
               "type": "program",
               "place": "",
@@ -2058,8 +2058,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "ôSMA",
               "type": "program",
               "place": "",
@@ -2071,8 +2071,8 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
-              "end": "17:00",
+              "time": "14:45",
+              "end": "16:15",
               "title": "Športy",
               "type": "program",
               "place": "",
@@ -2084,7 +2084,7 @@
               "helperIds": []
             },
             {
-              "time": "16:00",
+              "time": "16:15",
               "end": "18:00",
               "title": "Vodný program",
               "type": "program",
@@ -2098,7 +2098,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -2110,7 +2110,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NASTUP",
               "type": "program",
@@ -2124,7 +2124,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYENA",
               "type": "režim",
               "place": "",
@@ -2136,8 +2136,8 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
-              "end": "21:00",
+              "time": "19:30",
+              "end": "20:45",
               "title": "Dzive Labute majú talent",
               "type": "program",
               "place": "",
@@ -2156,7 +2156,7 @@
               ]
             },
             {
-              "time": "20:00",
+              "time": "20:45",
               "end": "21:00",
               "title": "Čitko",
               "type": "režim",
@@ -2170,7 +2170,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -2182,8 +2182,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "staff stres",
               "type": "program",
               "place": "",
@@ -2195,8 +2195,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -2233,6 +2233,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "J8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -2245,21 +2258,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "J8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -2271,7 +2271,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -2285,7 +2285,7 @@
             },
             {
               "time": "10:00",
-              "end": "11:00",
+              "end": "10:30",
               "title": "Buddy čas",
               "type": "režim",
               "place": "",
@@ -2297,7 +2297,7 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
+              "time": "10:30",
               "end": "11:00",
               "title": "Cvičko",
               "type": "program",
@@ -2335,7 +2335,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIELKA",
               "type": "program",
               "place": "",
@@ -2347,8 +2347,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:45",
               "title": "Nočná hra",
               "type": "program",
               "place": "",
@@ -2360,7 +2360,7 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
+              "time": "21:45",
               "end": "22:00",
               "title": "staff stret",
               "type": "porada",
@@ -2373,8 +2373,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -2422,7 +2422,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -2434,7 +2434,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NÁŠUP",
               "type": "program",
@@ -2448,7 +2448,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYDINA",
               "type": "režim",
               "place": "",
@@ -2460,8 +2460,8 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
-              "end": "21:00",
+              "time": "19:30",
+              "end": "20:45",
               "title": "Chill + Buddy time",
               "type": "režim",
               "place": "",
@@ -2473,7 +2473,7 @@
               "helperIds": []
             },
             {
-              "time": "20:00",
+              "time": "20:45",
               "end": "21:00",
               "title": "Čitko",
               "type": "režim",
@@ -2487,7 +2487,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -2499,8 +2499,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "staff stret",
               "type": "porada",
               "place": "",
@@ -2512,8 +2512,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -2550,6 +2550,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "L8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -2562,21 +2575,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "L8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -2588,7 +2588,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -2602,7 +2602,7 @@
             },
             {
               "time": "10:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "SPARTA",
               "type": "program",
               "place": "",
@@ -2619,7 +2619,7 @@
               ]
             },
             {
-              "time": "12:00",
+              "time": "12:30",
               "end": "13:00",
               "title": "Služby",
               "type": "logistika",
@@ -2633,7 +2633,7 @@
             },
             {
               "time": "13:00",
-              "end": "14:00",
+              "end": "13:45",
               "title": "OBED",
               "type": "režim",
               "place": "",
@@ -2645,8 +2645,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:45",
+              "end": "14:45",
               "title": "ŠIESTA",
               "type": "program",
               "place": "",
@@ -2658,8 +2658,8 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
-              "end": "17:00",
+              "time": "14:45",
+              "end": "16:15",
               "title": "Robota",
               "type": "program",
               "place": "",
@@ -2671,7 +2671,7 @@
               "helperIds": []
             },
             {
-              "time": "16:00",
+              "time": "16:15",
               "end": "17:00",
               "title": "Kupkanye",
               "type": "program",
@@ -2698,7 +2698,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -2710,7 +2710,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NASTUP",
               "type": "program",
@@ -2724,7 +2724,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYENA",
               "type": "režim",
               "place": "",
@@ -2736,7 +2736,7 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
+              "time": "19:30",
               "end": "21:00",
               "title": "Táborák",
               "type": "program",
@@ -2751,7 +2751,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
@@ -2763,8 +2763,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "Sľuby",
               "type": "program",
               "place": "",
@@ -2776,8 +2776,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:30",
+              "end": "21:45",
               "title": "Prechod R",
               "type": "program",
               "place": "",
@@ -2789,7 +2789,7 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
+              "time": "21:45",
               "end": "22:00",
               "title": "staff stret",
               "type": "porada",
@@ -2802,8 +2802,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -2840,6 +2840,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "M8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -2852,21 +2865,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "M8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -2878,8 +2878,8 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
-              "end": "11:00",
+              "time": "09:30",
+              "end": "10:45",
               "title": "Spätná väzba",
               "type": "porada",
               "place": "",
@@ -2891,8 +2891,8 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
-              "end": "13:00",
+              "time": "10:45",
+              "end": "12:15",
               "title": "Pratanye",
               "type": "program",
               "place": "",
@@ -2904,8 +2904,8 @@
               "helperIds": []
             },
             {
-              "time": "12:00",
-              "end": "14:00",
+              "time": "12:15",
+              "end": "13:15",
               "title": "Spomíname",
               "type": "program",
               "place": "",
@@ -2918,7 +2918,7 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
+              "time": "13:15",
               "end": "14:00",
               "title": "OBED",
               "type": "režim",
@@ -2932,7 +2932,7 @@
             },
             {
               "time": "14:00",
-              "end": "15:00",
+              "end": "14:30",
               "title": "Rozlúčka s miestom",
               "type": "program",
               "place": "",
@@ -2944,7 +2944,7 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
+              "time": "14:30",
               "end": "15:00",
               "title": "SLOVO NA CESTU",
               "type": "porada",
@@ -2959,7 +2959,7 @@
             },
             {
               "time": "15:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "Cesta domov",
               "type": "logistika",
               "place": "",
@@ -2971,8 +2971,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:30",
               "title": "kto?",
               "type": "program",
               "place": "",
@@ -2984,8 +2984,8 @@
               "helperIds": []
             },
             {
-              "time": "22:00",
-              "end": "23:00",
+              "time": "22:15",
+              "end": "22:30",
               "title": "Východ hviezd",
               "type": "program",
               "place": "",
@@ -3028,6 +3028,19 @@
             },
             {
               "time": "08:00",
+              "end": "08:45",
+              "title": "R,H príprava",
+              "type": "logistika",
+              "place": "",
+              "owner": "",
+              "helpers": [],
+              "notes": "",
+              "sourceCell": "B8",
+              "ownerId": "",
+              "helperIds": []
+            },
+            {
+              "time": "08:45",
               "end": "09:00",
               "title": "NÁSTUP",
               "type": "porada",
@@ -3040,21 +3053,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "09:00",
-              "title": "R,H príprava",
-              "type": "logistika",
-              "place": "",
-              "owner": "",
-              "helpers": [],
-              "notes": "",
-              "sourceCell": "B8",
-              "ownerId": "",
-              "helperIds": []
-            },
-            {
               "time": "09:00",
-              "end": "10:00",
+              "end": "09:30",
               "title": "RAŇAJKY",
               "type": "režim",
               "place": "",
@@ -3066,7 +3066,7 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
+              "time": "09:30",
               "end": "10:00",
               "title": "ZAMYSLENIE",
               "type": "program",
@@ -3080,7 +3080,7 @@
             },
             {
               "time": "10:00",
-              "end": "11:00",
+              "end": "10:30",
               "title": "Buddy čas",
               "type": "režim",
               "place": "",
@@ -3092,7 +3092,7 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
+              "time": "10:30",
               "end": "11:00",
               "title": "Cvičko",
               "type": "program",
@@ -3106,7 +3106,7 @@
             },
             {
               "time": "11:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "SURVIVAL - začiatok, stavanie prístreškov",
               "type": "survival",
               "place": "",
@@ -3129,8 +3129,8 @@
               ]
             },
             {
-              "time": "12:00",
-              "end": "14:00",
+              "time": "12:30",
+              "end": "13:30",
               "title": "Príprava obeda",
               "type": "režim",
               "place": "",
@@ -3142,8 +3142,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:30",
+              "end": "14:15",
               "title": "OBED",
               "type": "režim",
               "place": "",
@@ -3155,8 +3155,8 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
-              "end": "18:00",
+              "time": "14:15",
+              "end": "17:15",
               "title": "Stavanie prístreškov",
               "type": "program",
               "place": "",
@@ -3168,7 +3168,7 @@
               "helperIds": []
             },
             {
-              "time": "17:00",
+              "time": "17:15",
               "end": "18:00",
               "title": "Príprava večere",
               "type": "logistika",
@@ -3182,7 +3182,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -3195,7 +3195,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "21:00",
               "title": "Ohnivé hry",
               "type": "program",
@@ -3209,7 +3209,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIELKA",
               "type": "program",
               "place": "",
@@ -3221,8 +3221,8 @@
               "helperIds": []
             },
             {
-              "time": "21:00",
-              "end": "22:00",
+              "time": "21:15",
+              "end": "21:45",
               "title": "Nočná hra",
               "type": "program",
               "place": "",
@@ -3246,7 +3246,7 @@
           "items": [
             {
               "time": "07:00",
-              "end": "09:00",
+              "end": "08:15",
               "title": "BHR",
               "type": "program",
               "place": "",
@@ -3258,8 +3258,8 @@
               "helperIds": []
             },
             {
-              "time": "08:00",
-              "end": "10:00",
+              "time": "08:15",
+              "end": "09:15",
               "title": "Hung(a)ry Games - raňajky a obed",
               "type": "režim",
               "place": "",
@@ -3271,8 +3271,8 @@
               "helperIds": []
             },
             {
-              "time": "09:00",
-              "end": "11:00",
+              "time": "09:15",
+              "end": "10:15",
               "title": "RAŇAJKY  + čaj",
               "type": "režim",
               "place": "",
@@ -3284,7 +3284,7 @@
               "helperIds": []
             },
             {
-              "time": "10:00",
+              "time": "10:15",
               "end": "11:00",
               "title": "Obľúbená hra",
               "type": "program",
@@ -3298,7 +3298,7 @@
             },
             {
               "time": "11:00",
-              "end": "13:00",
+              "end": "12:30",
               "title": "Mapovanie okolia + prístreškov",
               "type": "program",
               "place": "",
@@ -3310,8 +3310,8 @@
               "helperIds": []
             },
             {
-              "time": "12:00",
-              "end": "14:00",
+              "time": "12:30",
+              "end": "13:30",
               "title": "Príprava obeda",
               "type": "režim",
               "place": "",
@@ -3323,8 +3323,8 @@
               "helperIds": []
             },
             {
-              "time": "13:00",
-              "end": "15:00",
+              "time": "13:30",
+              "end": "14:15",
               "title": "OBED",
               "type": "režim",
               "place": "",
@@ -3336,8 +3336,8 @@
               "helperIds": []
             },
             {
-              "time": "14:00",
-              "end": "17:00",
+              "time": "14:15",
+              "end": "16:15",
               "title": "CTF",
               "type": "program",
               "place": "",
@@ -3349,8 +3349,8 @@
               "helperIds": []
             },
             {
-              "time": "16:00",
-              "end": "18:00",
+              "time": "16:15",
+              "end": "17:15",
               "title": "Likvidácia",
               "type": "program",
               "place": "",
@@ -3362,7 +3362,7 @@
               "helperIds": []
             },
             {
-              "time": "17:00",
+              "time": "17:15",
               "end": "18:00",
               "title": "Prechádzka na kanné",
               "type": "program",
@@ -3376,7 +3376,7 @@
             },
             {
               "time": "18:00",
-              "end": "19:00",
+              "end": "18:45",
               "title": "večera",
               "type": "režim",
               "place": "",
@@ -3388,7 +3388,7 @@
               "helperIds": []
             },
             {
-              "time": "18:00",
+              "time": "18:45",
               "end": "19:00",
               "title": "NÁŠUP",
               "type": "program",
@@ -3402,7 +3402,7 @@
             },
             {
               "time": "19:00",
-              "end": "20:00",
+              "end": "19:30",
               "title": "HYDINA",
               "type": "režim",
               "place": "",
@@ -3414,8 +3414,8 @@
               "helperIds": []
             },
             {
-              "time": "19:00",
-              "end": "21:00",
+              "time": "19:30",
+              "end": "20:45",
               "title": "Chill + Buddy time",
               "type": "režim",
               "place": "",
@@ -3427,7 +3427,7 @@
               "helperIds": []
             },
             {
-              "time": "20:00",
+              "time": "20:45",
               "end": "21:00",
               "title": "Čitko",
               "type": "režim",
@@ -3441,7 +3441,7 @@
             },
             {
               "time": "21:00",
-              "end": "22:00",
+              "end": "21:15",
               "title": "VEČIERKA",
               "type": "režim",
               "place": "",
